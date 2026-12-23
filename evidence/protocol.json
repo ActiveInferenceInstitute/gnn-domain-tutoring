@@ -3,7 +3,7 @@
   "limitations": [
     "Synthetic learner streams and simulation; no versioned ASSISTments or other empirical learner records were used.",
     "Two skills and one confusable misconception only; response benchmark fits a two-state BKT without explicit misconception state.",
-    "Tutoring action effects are modeled, not estimated from observational logs; causal tutoring claims remain deferred.",
+    "Tutoring action effects are modeled, not estimated from observational logs; causal tutoring claims remain out of scope.",
     "Retention gap has forgetting removed by design; no learner-level demographics or clustering beyond synthetic learner IDs."
   ],
   "release_boundary": "Local exploratory synthetic pilot only. No remote writes, publication, merge or deposit. No tutoring effect or empirical learner claim.",
@@ -70,7 +70,7 @@
     "warmup_trials": 4
   },
   "schema": "tutoring-pilot-protocol/v1",
-  "study": "Deferred Study 11: Tutoring and curriculum design",
+  "study": "GNN Research Study 11: Tutoring and curriculum design",
   "tutoring_simulation": {
     "adaptive_model_gain": 0.16,
     "adaptive_test_guess": 0.2,

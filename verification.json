@@ -1,13 +1,13 @@
 {
   "code_files_sha256": {
-    "run.sh": "1c53d67110aa4696deeb1da591c704d0a0a67dcded99f306a8f00236966af492",
+    "run.sh": "db0b1e4135c302d6a19ce6ec137f7dcb1556049a89a96c1ec8c89506c8ac6c71",
     "tests/test_core.py": "e2602ba285ea89ed7d02f18a8e07b75de602151689dc45110468aeb95d5e9639",
     "tests/test_study.py": "f3523d013971c99773d46d71280bb2277d578d26eab174d05c18d7bb9b05b4b7",
-    "tools/make_receipt.py": "38dab924e9d5000b37effe097374526b5349f45475fdb165c93dcf3382636d71",
-    "tutoring_study/__init__.py": "e2fa0804a17966d81143b9b1870ed11b114976763f7cb3048d68d18b50d6e0fa",
+    "tools/make_receipt.py": "a6e739f95988a972e9a5dcffce3c0dc1efb2fac887f7d94ac6b91d3648134ffa",
+    "tutoring_study/__init__.py": "9a145b27ff52b70142982b2db2c270090d6ca1362e72b3dcf1107167da0d894a",
     "tutoring_study/config.py": "b1c7aa19926841dd136006e36e84137cf5b186ba95f824df21aea2c112f34e73",
     "tutoring_study/core.py": "312ba8194a1d54570e9a9fe5011737283bd2fa4dc2ec73ab83c48ee2bcb840c2",
-    "tutoring_study/study.py": "0e175f78bf019a02495cae9a3383a6c78c000e00fc27b56522e94a8f05b11d29"
+    "tutoring_study/study.py": "d25d8b7a2548441be263e2d046aaf0880c4d879da64bd1551cc454309bde1b46"
   },
   "data": {
     "eval_learners": 128,
@@ -20,28 +20,27 @@
     "source": "pinned in-code synthetic learner streams and simulation seeds",
     "train_learners": 128
   },
-  "deferred_rank": 11,
   "evidence": {
     "files_sha256": {
       "analysis.json": "66d82003a0535cebd73fb0478918a46404d606bdaafb2d7c9d4860bcd37ff701",
       "bkt-eval-results.json": "b5b4a8c4def3ea11855c26c989c91387522da9f8f8fd068e351725cacaa340fb",
-      "protocol.json": "c40f2347bc4e89638014019bab64ebff5f54639595ac671ab42b78f9b877e3e5",
-      "report.md": "7bb72fcae3dc10200f63afa8ed0eef0398f1376b27a9ce56dae2901c57fb8828",
+      "protocol.json": "4eeb4a72d98a0b02717c04dcbdc672cf261ecc834ec0386e1820a3d3ffd3ea13",
+      "report.md": "be98c8743306c6cc415cb10e61d46983b115d4db9820fb87b077309a5f706676",
       "sample-trace.json": "8c3c39f05eef8a8f435d342cf4277401eeb64087e2fad77ff14578511ab5e2c8",
       "simulation-results.json": "546ca8c2711082b9fb71708cde6b015ff41585053f4a07d1d20f5b72504b7b99"
     },
     "manifest": "evidence/manifest.json",
-    "manifest_sha256": "313e3b06713a0f06b821fab7a73a88f5e2c086e6de0fc0d88d2c229b87544f47",
+    "manifest_sha256": "19099872570eafb53c2c758c17d9d173190e8bbb36ef8d58340970637023b0e2",
     "replay": {
       "command": "PYTHON=python3.13 sh run.sh verify",
       "evidence_files_checked": 6,
       "log": "verification/replay.log",
-      "log_sha256": "a2b04dcb1e151b0ca8c7e8a35e2109f1fbe6c5b78c4d8b741166c4cb15ea53f0",
+      "log_sha256": "7f38726f97aef7ce894a361e277314d5db5f348aae5d65441ff8f12fe89baaea",
       "ok": true,
       "replayed_files": 6
     },
     "study_run_log": "verification/study.log",
-    "study_run_log_sha256": "eb27ee912577a555f378982c8e61e29f6fd7b902a9c7be198a15e810a9fa37b2"
+    "study_run_log_sha256": "71f00300bdb2ac54da94802747f7dd205ac01dea1210dc6e48e5043040c94e10"
   },
   "gate_checks": {
     "bkt_fit_completed_for_two_skills": true,
@@ -57,15 +56,15 @@
     "wait_control_has_zero_teaching": true
   },
   "id": "11",
-  "name": "gnn-deferred-11-tutoring",
+  "name": "gnn-domain-tutoring",
   "promotion_gate": {
-    "empirical_tutoring_claims": "deferred",
+    "empirical_tutoring_claims": "out of scope",
     "local_equal_teaching_time_simulation": true,
     "local_forgetting_removed": true,
     "local_learner_disjoint_split": true,
     "local_mastery_baseline_same_stream": true,
     "local_synthetic_gate_satisfied": true,
-    "original_deferred_entry_modified": false
+    "original_program_entry_modified": false
   },
   "python": "3.13.18",
   "release": {
@@ -75,6 +74,7 @@
     "state": "local exploratory candidate, unreleased",
     "uploaded": false
   },
+  "research_rank": 11,
   "results": {
     "fits": {
       "1": {
@@ -264,7 +264,7 @@
       }
     }
   },
-  "schema": "gnn-deferred-study-verification/v1",
+  "schema": "gnn-research-study-verification/v1",
   "stage": "exploratory-local-pilot",
   "test_runs": {
     "Python 3.13.18": {
@@ -280,8 +280,8 @@
   },
   "verification_logs_sha256": {
     "verification/check.log": "bb9e6dfdf72708371532dae05f0e9f75eb1c53708fd2e70e260724501518c4ae",
-    "verification/replay.log": "a2b04dcb1e151b0ca8c7e8a35e2109f1fbe6c5b78c4d8b741166c4cb15ea53f0",
-    "verification/study.log": "eb27ee912577a555f378982c8e61e29f6fd7b902a9c7be198a15e810a9fa37b2",
+    "verification/replay.log": "7f38726f97aef7ce894a361e277314d5db5f348aae5d65441ff8f12fe89baaea",
+    "verification/study.log": "71f00300bdb2ac54da94802747f7dd205ac01dea1210dc6e48e5043040c94e10",
     "verification/test-index.csv": "de71f70308ff3ee4d13c6ba74e8fe845701c43408d73f766179eac921ff57554"
   },
   "verified_utc": "2026-12-23T00:10:05+00:00"

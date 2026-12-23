@@ -1,6 +1,6 @@
 # Tutoring and curriculum design pilot
 
-Local exploratory synthetic pilot for Deferred Study 11. No remote write or public release occurred.
+Local exploratory synthetic pilot for GNN Research Study 11. No remote write or public release occurred.
 
 ## Gate checks
 

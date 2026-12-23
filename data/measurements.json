@@ -1370,7 +1370,7 @@
       "limitations": [
         "Synthetic learner streams and simulation; no versioned ASSISTments or other empirical learner records were used.",
         "Two skills and one confusable misconception only; response benchmark fits a two-state BKT without explicit misconception state.",
-        "Tutoring action effects are modeled, not estimated from observational logs; causal tutoring claims remain deferred.",
+        "Tutoring action effects are modeled, not estimated from observational logs; causal tutoring claims remain out of scope.",
         "Retention gap has forgetting removed by design; no learner-level demographics or clustering beyond synthetic learner IDs."
       ],
       "release_boundary": "Local exploratory synthetic pilot only. No remote writes, publication, merge or deposit. No tutoring effect or empirical learner claim.",
@@ -1437,7 +1437,7 @@
         "warmup_trials": 4
       },
       "schema": "tutoring-pilot-protocol/v1",
-      "study": "Deferred Study 11: Tutoring and curriculum design",
+      "study": "GNN Research Study 11: Tutoring and curriculum design",
       "tutoring_simulation": {
         "adaptive_model_gain": 0.16,
         "adaptive_test_guess": 0.2,
@@ -13344,11 +13344,11 @@
   "evidence_files_sha256": {
     "analysis.json": "66d82003a0535cebd73fb0478918a46404d606bdaafb2d7c9d4860bcd37ff701",
     "bkt-eval-results.json": "b5b4a8c4def3ea11855c26c989c91387522da9f8f8fd068e351725cacaa340fb",
-    "protocol.json": "c40f2347bc4e89638014019bab64ebff5f54639595ac671ab42b78f9b877e3e5",
+    "protocol.json": "4eeb4a72d98a0b02717c04dcbdc672cf261ecc834ec0386e1820a3d3ffd3ea13",
     "sample-trace.json": "8c3c39f05eef8a8f435d342cf4277401eeb64087e2fad77ff14578511ab5e2c8",
     "simulation-results.json": "546ca8c2711082b9fb71708cde6b015ff41585053f4a07d1d20f5b72504b7b99"
   },
-  "evidence_manifest_sha256": "313e3b06713a0f06b821fab7a73a88f5e2c086e6de0fc0d88d2c229b87544f47",
+  "evidence_manifest_sha256": "19099872570eafb53c2c758c17d9d173190e8bbb36ef8d58340970637023b0e2",
   "study": 11,
   "title": "Tutoring and curriculum design"
 }
