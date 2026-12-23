@@ -1,6 +1,12 @@
 # Tutoring and curriculum design: should a tutor teach, test or wait?
 
-**Status: unreleased research preprint; no DOI assigned.** Publication-ready manuscript for Tutoring and curriculum design in the Active Inference Institute GNN domain series, with the verified pilot code, pinned evidence, tests, historical receipt, six-chapter manuscript and tracked PDF, HTML and offline receipt.
+[Read the paper](paper/gnn-domain-tutoring.pdf) · [Manuscript source](docs/manuscript/) · [Reproduce the work](docs/release.md) · [Evidence](evidence/) · [Source release v2026.12.23](https://github.com/ActiveInferenceInstitute/gnn-domain-tutoring/tree/v2026.12.23)
+
+Daniel Ari Friedman · Active Inference Institute · [daniel@activeinference.institute](mailto:daniel@activeinference.institute)
+
+**Preprint** · [DOI 10.5281/zenodo.25580569](https://doi.org/10.5281/zenodo.25580569) · [Concept DOI 10.5281/zenodo.25580568](https://doi.org/10.5281/zenodo.25580568) · [Zenodo record 25580569](https://zenodo.org/records/25580569) · [Source release v2026.12.23](https://github.com/ActiveInferenceInstitute/gnn-domain-tutoring/releases/tag/v2026.12.23) · [Offline HTML](paper/gnn-domain-tutoring.html) · [Source on main](https://github.com/ActiveInferenceInstitute/gnn-domain-tutoring/tree/main)
+
+**Status: published research preprint; DOI [10.5281/zenodo.25580569](https://doi.org/10.5281/zenodo.25580569) · Source release [v2026.12.23](https://github.com/ActiveInferenceInstitute/gnn-domain-tutoring/tree/v2026.12.23).** Publication-ready manuscript for Tutoring and curriculum design in the Active Inference Institute GNN domain series, with the verified pilot code, pinned evidence, tests, historical receipt, six-chapter manuscript and tracked PDF, HTML and offline receipt.
 
 ## Question
 
