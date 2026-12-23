@@ -35,12 +35,12 @@
       "command": "PYTHON=python3.13 sh run.sh verify",
       "evidence_files_checked": 6,
       "log": "verification/replay.log",
-      "log_sha256": "7f38726f97aef7ce894a361e277314d5db5f348aae5d65441ff8f12fe89baaea",
+      "log_sha256": "2076b05c0f676428ed325b1b16f4290842b53da92ee1fbbefabea421a674ccc4",
       "ok": true,
       "replayed_files": 6
     },
     "study_run_log": "verification/study.log",
-    "study_run_log_sha256": "71f00300bdb2ac54da94802747f7dd205ac01dea1210dc6e48e5043040c94e10"
+    "study_run_log_sha256": "a4e73d4f62892340aed175283191875afeb04038f7dff025d9dafad01ca797af"
   },
   "gate_checks": {
     "bkt_fit_completed_for_two_skills": true,
@@ -280,8 +280,8 @@
   },
   "verification_logs_sha256": {
     "verification/check.log": "bb9e6dfdf72708371532dae05f0e9f75eb1c53708fd2e70e260724501518c4ae",
-    "verification/replay.log": "7f38726f97aef7ce894a361e277314d5db5f348aae5d65441ff8f12fe89baaea",
-    "verification/study.log": "71f00300bdb2ac54da94802747f7dd205ac01dea1210dc6e48e5043040c94e10",
+    "verification/replay.log": "2076b05c0f676428ed325b1b16f4290842b53da92ee1fbbefabea421a674ccc4",
+    "verification/study.log": "a4e73d4f62892340aed175283191875afeb04038f7dff025d9dafad01ca797af",
     "verification/test-index.csv": "de71f70308ff3ee4d13c6ba74e8fe845701c43408d73f766179eac921ff57554"
   },
   "verified_utc": "2026-12-23T00:10:05+00:00"
