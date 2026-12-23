@@ -1,9 +1,9 @@
 {
   "code_files": {
-    "__init__.py": "e2fa0804a17966d81143b9b1870ed11b114976763f7cb3048d68d18b50d6e0fa",
+    "__init__.py": "9a145b27ff52b70142982b2db2c270090d6ca1362e72b3dcf1107167da0d894a",
     "config.py": "b1c7aa19926841dd136006e36e84137cf5b186ba95f824df21aea2c112f34e73",
     "core.py": "312ba8194a1d54570e9a9fe5011737283bd2fa4dc2ec73ab83c48ee2bcb840c2",
-    "study.py": "0e175f78bf019a02495cae9a3383a6c78c000e00fc27b56522e94a8f05b11d29"
+    "study.py": "d25d8b7a2548441be263e2d046aaf0880c4d879da64bd1551cc454309bde1b46"
   },
   "created_by": "tutoring_study.study",
   "evidence_files": {
@@ -16,12 +16,12 @@
       "sha256": "b5b4a8c4def3ea11855c26c989c91387522da9f8f8fd068e351725cacaa340fb"
     },
     "protocol.json": {
-      "bytes": 3221,
-      "sha256": "c40f2347bc4e89638014019bab64ebff5f54639595ac671ab42b78f9b877e3e5"
+      "bytes": 3229,
+      "sha256": "4eeb4a72d98a0b02717c04dcbdc672cf261ecc834ec0386e1820a3d3ffd3ea13"
     },
     "report.md": {
-      "bytes": 2791,
-      "sha256": "7bb72fcae3dc10200f63afa8ed0eef0398f1376b27a9ce56dae2901c57fb8828"
+      "bytes": 2795,
+      "sha256": "be98c8743306c6cc415cb10e61d46983b115d4db9820fb87b077309a5f706676"
     },
     "sample-trace.json": {
       "bytes": 6114,

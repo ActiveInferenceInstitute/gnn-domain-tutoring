@@ -82,7 +82,7 @@ def write_json(path: Path, value: Any) -> None:
 def collect_protocol() -> dict[str, Any]:
     return {
         "schema": "tutoring-pilot-protocol/v1",
-        "study": "Deferred Study 11: Tutoring and curriculum design",
+        "study": "GNN Research Study 11: Tutoring and curriculum design",
         "date": "2026-12-22",
         "release_boundary": "Local exploratory synthetic pilot only. No remote writes, publication, merge or deposit. No tutoring effect or empirical learner claim.",
         "response_benchmark": {
@@ -144,7 +144,7 @@ def collect_protocol() -> dict[str, Any]:
         "limitations": [
             "Synthetic learner streams and simulation; no versioned ASSISTments or other empirical learner records were used.",
             "Two skills and one confusable misconception only; response benchmark fits a two-state BKT without explicit misconception state.",
-            "Tutoring action effects are modeled, not estimated from observational logs; causal tutoring claims remain deferred.",
+            "Tutoring action effects are modeled, not estimated from observational logs; causal tutoring claims remain out of scope.",
             "Retention gap has forgetting removed by design; no learner-level demographics or clustering beyond synthetic learner IDs.",
         ],
     }
@@ -303,7 +303,7 @@ def write_report(path: Path, analysis: dict[str, Any]) -> None:
     lines = [
         "# Tutoring and curriculum design pilot",
         "",
-        "Local exploratory synthetic pilot for Deferred Study 11. No remote write or public release occurred.",
+        "Local exploratory synthetic pilot for GNN Research Study 11. No remote write or public release occurred.",
         "",
         "## Gate checks",
         "",

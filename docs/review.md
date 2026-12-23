@@ -59,7 +59,7 @@ action variation are available.
 replay on same stream, equal-teaching-time delayed retention simulation with
 forgetting removed, deterministic tests and evidence replay.
 
-**Remains deferred:** versioned ASSISTments or other empirical response/hint/
+**Remains out of scope:** versioned ASSISTments or other empirical response/hint/
 latency data; controlled action variation; external learner validation; causal
 tutoring effect claims. Synthetic learners and modeled action effects do not
 establish a real tutoring intervention.
