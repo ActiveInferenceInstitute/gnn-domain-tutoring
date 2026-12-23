@@ -1,0 +1,1154 @@
+[
+  {
+    "bkt_log_loss": 11.902667382,
+    "confused": 0,
+    "learner_id": 128,
+    "mastery_log_loss": 12.801598883,
+    "mastery_minus_bkt": 0.898931501,
+    "predictions": 16,
+    "seed": 11128
+  },
+  {
+    "bkt_log_loss": 8.675743978,
+    "confused": 0,
+    "learner_id": 129,
+    "mastery_log_loss": 9.359579506,
+    "mastery_minus_bkt": 0.683835528,
+    "predictions": 16,
+    "seed": 11129
+  },
+  {
+    "bkt_log_loss": 8.53052829,
+    "confused": 0,
+    "learner_id": 130,
+    "mastery_log_loss": 9.741328088,
+    "mastery_minus_bkt": 1.210799797,
+    "predictions": 16,
+    "seed": 11130
+  },
+  {
+    "bkt_log_loss": 11.891232192,
+    "confused": 0,
+    "learner_id": 131,
+    "mastery_log_loss": 12.67252184,
+    "mastery_minus_bkt": 0.781289648,
+    "predictions": 16,
+    "seed": 11131
+  },
+  {
+    "bkt_log_loss": 7.442566241,
+    "confused": 0,
+    "learner_id": 132,
+    "mastery_log_loss": 8.367456247,
+    "mastery_minus_bkt": 0.924890006,
+    "predictions": 16,
+    "seed": 11132
+  },
+  {
+    "bkt_log_loss": 6.481603638,
+    "confused": 0,
+    "learner_id": 133,
+    "mastery_log_loss": 6.805451388,
+    "mastery_minus_bkt": 0.32384775,
+    "predictions": 16,
+    "seed": 11133
+  },
+  {
+    "bkt_log_loss": 5.177351363,
+    "confused": 0,
+    "learner_id": 134,
+    "mastery_log_loss": 6.399986279,
+    "mastery_minus_bkt": 1.222634917,
+    "predictions": 16,
+    "seed": 11134
+  },
+  {
+    "bkt_log_loss": 9.887946587,
+    "confused": 0,
+    "learner_id": 135,
+    "mastery_log_loss": 10.616796825,
+    "mastery_minus_bkt": 0.728850239,
+    "predictions": 16,
+    "seed": 11135
+  },
+  {
+    "bkt_log_loss": 8.107376813,
+    "confused": 0,
+    "learner_id": 136,
+    "mastery_log_loss": 7.204305437,
+    "mastery_minus_bkt": -0.903071376,
+    "predictions": 16,
+    "seed": 11136
+  },
+  {
+    "bkt_log_loss": 7.446895461,
+    "confused": 0,
+    "learner_id": 137,
+    "mastery_log_loss": 8.784215361,
+    "mastery_minus_bkt": 1.337319901,
+    "predictions": 16,
+    "seed": 11137
+  },
+  {
+    "bkt_log_loss": 5.402732731,
+    "confused": 0,
+    "learner_id": 138,
+    "mastery_log_loss": 6.623129831,
+    "mastery_minus_bkt": 1.220397099,
+    "predictions": 16,
+    "seed": 11138
+  },
+  {
+    "bkt_log_loss": 11.348277524,
+    "confused": 0,
+    "learner_id": 139,
+    "mastery_log_loss": 12.003091186,
+    "mastery_minus_bkt": 0.654813663,
+    "predictions": 16,
+    "seed": 11139
+  },
+  {
+    "bkt_log_loss": 2.527973125,
+    "confused": 0,
+    "learner_id": 140,
+    "mastery_log_loss": 3.14028846,
+    "mastery_minus_bkt": 0.612315335,
+    "predictions": 16,
+    "seed": 11140
+  },
+  {
+    "bkt_log_loss": 7.853065046,
+    "confused": 0,
+    "learner_id": 141,
+    "mastery_log_loss": 10.51143631,
+    "mastery_minus_bkt": 2.658371264,
+    "predictions": 16,
+    "seed": 11141
+  },
+  {
+    "bkt_log_loss": 6.45806918,
+    "confused": 1,
+    "learner_id": 142,
+    "mastery_log_loss": 6.08858768,
+    "mastery_minus_bkt": -0.369481499,
+    "predictions": 16,
+    "seed": 11142
+  },
+  {
+    "bkt_log_loss": 11.958574452,
+    "confused": 0,
+    "learner_id": 143,
+    "mastery_log_loss": 13.065564428,
+    "mastery_minus_bkt": 1.106989976,
+    "predictions": 16,
+    "seed": 11143
+  },
+  {
+    "bkt_log_loss": 5.400923565,
+    "confused": 0,
+    "learner_id": 144,
+    "mastery_log_loss": 6.440808274,
+    "mastery_minus_bkt": 1.039884709,
+    "predictions": 16,
+    "seed": 11144
+  },
+  {
+    "bkt_log_loss": 5.814057353,
+    "confused": 1,
+    "learner_id": 145,
+    "mastery_log_loss": 4.972869924,
+    "mastery_minus_bkt": -0.841187429,
+    "predictions": 16,
+    "seed": 11145
+  },
+  {
+    "bkt_log_loss": 5.665562844,
+    "confused": 1,
+    "learner_id": 146,
+    "mastery_log_loss": 5.865444129,
+    "mastery_minus_bkt": 0.199881285,
+    "predictions": 16,
+    "seed": 11146
+  },
+  {
+    "bkt_log_loss": 9.449854764,
+    "confused": 0,
+    "learner_id": 147,
+    "mastery_log_loss": 10.552258304,
+    "mastery_minus_bkt": 1.10240354,
+    "predictions": 16,
+    "seed": 11147
+  },
+  {
+    "bkt_log_loss": 8.922580384,
+    "confused": 0,
+    "learner_id": 148,
+    "mastery_log_loss": 10.105971201,
+    "mastery_minus_bkt": 1.183390818,
+    "predictions": 16,
+    "seed": 11148
+  },
+  {
+    "bkt_log_loss": 9.10018575,
+    "confused": 1,
+    "learner_id": 149,
+    "mastery_log_loss": 8.196428697,
+    "mastery_minus_bkt": -0.903757054,
+    "predictions": 16,
+    "seed": 11149
+  },
+  {
+    "bkt_log_loss": 8.31703347,
+    "confused": 1,
+    "learner_id": 150,
+    "mastery_log_loss": 9.477362542,
+    "mastery_minus_bkt": 1.160329072,
+    "predictions": 16,
+    "seed": 11150
+  },
+  {
+    "bkt_log_loss": 5.040841582,
+    "confused": 0,
+    "learner_id": 151,
+    "mastery_log_loss": 6.153126201,
+    "mastery_minus_bkt": 1.11228462,
+    "predictions": 16,
+    "seed": 11151
+  },
+  {
+    "bkt_log_loss": 9.550324303,
+    "confused": 0,
+    "learner_id": 152,
+    "mastery_log_loss": 9.218079944,
+    "mastery_minus_bkt": -0.332244359,
+    "predictions": 16,
+    "seed": 11152
+  },
+  {
+    "bkt_log_loss": 8.163352093,
+    "confused": 0,
+    "learner_id": 153,
+    "mastery_log_loss": 7.897452617,
+    "mastery_minus_bkt": -0.265899476,
+    "predictions": 16,
+    "seed": 11153
+  },
+  {
+    "bkt_log_loss": 6.66244271,
+    "confused": 1,
+    "learner_id": 154,
+    "mastery_log_loss": 7.86792463,
+    "mastery_minus_bkt": 1.205481919,
+    "predictions": 16,
+    "seed": 11154
+  },
+  {
+    "bkt_log_loss": 8.259136069,
+    "confused": 1,
+    "learner_id": 155,
+    "mastery_log_loss": 9.988188166,
+    "mastery_minus_bkt": 1.729052097,
+    "predictions": 16,
+    "seed": 11155
+  },
+  {
+    "bkt_log_loss": 6.150353699,
+    "confused": 0,
+    "learner_id": 156,
+    "mastery_log_loss": 6.781734861,
+    "mastery_minus_bkt": 0.631381162,
+    "predictions": 16,
+    "seed": 11156
+  },
+  {
+    "bkt_log_loss": 5.13966597,
+    "confused": 0,
+    "learner_id": 157,
+    "mastery_log_loss": 5.642300578,
+    "mastery_minus_bkt": 0.502634608,
+    "predictions": 16,
+    "seed": 11157
+  },
+  {
+    "bkt_log_loss": 11.252390967,
+    "confused": 0,
+    "learner_id": 158,
+    "mastery_log_loss": 11.756231108,
+    "mastery_minus_bkt": 0.503840141,
+    "predictions": 16,
+    "seed": 11158
+  },
+  {
+    "bkt_log_loss": 10.098424894,
+    "confused": 0,
+    "learner_id": 159,
+    "mastery_log_loss": 9.206785937,
+    "mastery_minus_bkt": -0.891638957,
+    "predictions": 16,
+    "seed": 11159
+  },
+  {
+    "bkt_log_loss": 6.813873195,
+    "confused": 0,
+    "learner_id": 160,
+    "mastery_log_loss": 7.357099006,
+    "mastery_minus_bkt": 0.543225811,
+    "predictions": 16,
+    "seed": 11160
+  },
+  {
+    "bkt_log_loss": 12.894589835,
+    "confused": 0,
+    "learner_id": 161,
+    "mastery_log_loss": 12.213812218,
+    "mastery_minus_bkt": -0.680777617,
+    "predictions": 16,
+    "seed": 11161
+  },
+  {
+    "bkt_log_loss": 8.615326827,
+    "confused": 0,
+    "learner_id": 162,
+    "mastery_log_loss": 9.007358913,
+    "mastery_minus_bkt": 0.392032086,
+    "predictions": 16,
+    "seed": 11162
+  },
+  {
+    "bkt_log_loss": 3.81139425,
+    "confused": 0,
+    "learner_id": 163,
+    "mastery_log_loss": 4.097401186,
+    "mastery_minus_bkt": 0.286006936,
+    "predictions": 16,
+    "seed": 11163
+  },
+  {
+    "bkt_log_loss": 5.152362605,
+    "confused": 0,
+    "learner_id": 164,
+    "mastery_log_loss": 5.642300578,
+    "mastery_minus_bkt": 0.489937973,
+    "predictions": 16,
+    "seed": 11164
+  },
+  {
+    "bkt_log_loss": 6.242120466,
+    "confused": 0,
+    "learner_id": 165,
+    "mastery_log_loss": 6.663951825,
+    "mastery_minus_bkt": 0.421831359,
+    "predictions": 16,
+    "seed": 11165
+  },
+  {
+    "bkt_log_loss": 8.810519878,
+    "confused": 0,
+    "learner_id": 166,
+    "mastery_log_loss": 8.901998397,
+    "mastery_minus_bkt": 0.091478519,
+    "predictions": 16,
+    "seed": 11166
+  },
+  {
+    "bkt_log_loss": 8.27011713,
+    "confused": 0,
+    "learner_id": 167,
+    "mastery_log_loss": 9.213396996,
+    "mastery_minus_bkt": 0.943279866,
+    "predictions": 16,
+    "seed": 11167
+  },
+  {
+    "bkt_log_loss": 7.750533663,
+    "confused": 0,
+    "learner_id": 168,
+    "mastery_log_loss": 6.505346795,
+    "mastery_minus_bkt": -1.245186867,
+    "predictions": 16,
+    "seed": 11168
+  },
+  {
+    "bkt_log_loss": 8.292196296,
+    "confused": 0,
+    "learner_id": 169,
+    "mastery_log_loss": 8.743393367,
+    "mastery_minus_bkt": 0.451197071,
+    "predictions": 16,
+    "seed": 11169
+  },
+  {
+    "bkt_log_loss": 4.508597803,
+    "confused": 0,
+    "learner_id": 170,
+    "mastery_log_loss": 6.399986279,
+    "mastery_minus_bkt": 1.891388477,
+    "predictions": 16,
+    "seed": 11170
+  },
+  {
+    "bkt_log_loss": 10.89278338,
+    "confused": 0,
+    "learner_id": 171,
+    "mastery_log_loss": 10.880762371,
+    "mastery_minus_bkt": -0.012021009,
+    "predictions": 16,
+    "seed": 11171
+  },
+  {
+    "bkt_log_loss": 8.086681502,
+    "confused": 0,
+    "learner_id": 172,
+    "mastery_log_loss": 8.56107181,
+    "mastery_minus_bkt": 0.474390308,
+    "predictions": 16,
+    "seed": 11172
+  },
+  {
+    "bkt_log_loss": 4.984873262,
+    "confused": 0,
+    "learner_id": 173,
+    "mastery_log_loss": 6.153126201,
+    "mastery_minus_bkt": 1.16825294,
+    "predictions": 16,
+    "seed": 11173
+  },
+  {
+    "bkt_log_loss": 11.09456812,
+    "confused": 0,
+    "learner_id": 174,
+    "mastery_log_loss": 10.65761882,
+    "mastery_minus_bkt": -0.4369493,
+    "predictions": 16,
+    "seed": 11174
+  },
+  {
+    "bkt_log_loss": 9.183301443,
+    "confused": 0,
+    "learner_id": 175,
+    "mastery_log_loss": 8.496533289,
+    "mastery_minus_bkt": -0.686768154,
+    "predictions": 16,
+    "seed": 11175
+  },
+  {
+    "bkt_log_loss": 7.325715571,
+    "confused": 0,
+    "learner_id": 176,
+    "mastery_log_loss": 8.144312695,
+    "mastery_minus_bkt": 0.818597125,
+    "predictions": 16,
+    "seed": 11176
+  },
+  {
+    "bkt_log_loss": 11.495828468,
+    "confused": 0,
+    "learner_id": 177,
+    "mastery_log_loss": 11.103905922,
+    "mastery_minus_bkt": -0.391922546,
+    "predictions": 16,
+    "seed": 11177
+  },
+  {
+    "bkt_log_loss": 7.063216573,
+    "confused": 0,
+    "learner_id": 178,
+    "mastery_log_loss": 8.02652966,
+    "mastery_minus_bkt": 0.963313087,
+    "predictions": 16,
+    "seed": 11178
+  },
+  {
+    "bkt_log_loss": 7.878643477,
+    "confused": 0,
+    "learner_id": 179,
+    "mastery_log_loss": 8.431994768,
+    "mastery_minus_bkt": 0.553351291,
+    "predictions": 16,
+    "seed": 11179
+  },
+  {
+    "bkt_log_loss": 9.791042627,
+    "confused": 0,
+    "learner_id": 180,
+    "mastery_log_loss": 11.180866963,
+    "mastery_minus_bkt": 1.389824337,
+    "predictions": 16,
+    "seed": 11180
+  },
+  {
+    "bkt_log_loss": 5.141518466,
+    "confused": 1,
+    "learner_id": 181,
+    "mastery_log_loss": 6.176842728,
+    "mastery_minus_bkt": 1.035324262,
+    "predictions": 16,
+    "seed": 11181
+  },
+  {
+    "bkt_log_loss": 8.048320427,
+    "confused": 0,
+    "learner_id": 182,
+    "mastery_log_loss": 8.455711294,
+    "mastery_minus_bkt": 0.407390867,
+    "predictions": 16,
+    "seed": 11182
+  },
+  {
+    "bkt_log_loss": 3.409770185,
+    "confused": 1,
+    "learner_id": 183,
+    "mastery_log_loss": 2.917144909,
+    "mastery_minus_bkt": -0.492625276,
+    "predictions": 16,
+    "seed": 11183
+  },
+  {
+    "bkt_log_loss": 6.599906749,
+    "confused": 1,
+    "learner_id": 184,
+    "mastery_log_loss": 6.399986279,
+    "mastery_minus_bkt": -0.199920469,
+    "predictions": 16,
+    "seed": 11184
+  },
+  {
+    "bkt_log_loss": 12.367410269,
+    "confused": 0,
+    "learner_id": 185,
+    "mastery_log_loss": 12.578455331,
+    "mastery_minus_bkt": 0.211045062,
+    "predictions": 16,
+    "seed": 11185
+  },
+  {
+    "bkt_log_loss": 7.347007004,
+    "confused": 1,
+    "learner_id": 186,
+    "mastery_log_loss": 8.901998397,
+    "mastery_minus_bkt": 1.554991393,
+    "predictions": 16,
+    "seed": 11186
+  },
+  {
+    "bkt_log_loss": 3.409770185,
+    "confused": 1,
+    "learner_id": 187,
+    "mastery_log_loss": 2.917144909,
+    "mastery_minus_bkt": -0.492625276,
+    "predictions": 16,
+    "seed": 11187
+  },
+  {
+    "bkt_log_loss": 8.154677794,
+    "confused": 0,
+    "learner_id": 188,
+    "mastery_log_loss": 8.009424192,
+    "mastery_minus_bkt": -0.145253602,
+    "predictions": 16,
+    "seed": 11188
+  },
+  {
+    "bkt_log_loss": 6.982501127,
+    "confused": 0,
+    "learner_id": 189,
+    "mastery_log_loss": 7.961991139,
+    "mastery_minus_bkt": 0.979490011,
+    "predictions": 16,
+    "seed": 11189
+  },
+  {
+    "bkt_log_loss": 12.04132918,
+    "confused": 0,
+    "learner_id": 190,
+    "mastery_log_loss": 12.777882356,
+    "mastery_minus_bkt": 0.736553175,
+    "predictions": 16,
+    "seed": 11190
+  },
+  {
+    "bkt_log_loss": 7.807576549,
+    "confused": 1,
+    "learner_id": 191,
+    "mastery_log_loss": 8.784215361,
+    "mastery_minus_bkt": 0.976638812,
+    "predictions": 16,
+    "seed": 11191
+  },
+  {
+    "bkt_log_loss": 7.381071176,
+    "confused": 0,
+    "learner_id": 192,
+    "mastery_log_loss": 7.515704036,
+    "mastery_minus_bkt": 0.13463286,
+    "predictions": 16,
+    "seed": 11192
+  },
+  {
+    "bkt_log_loss": 11.069141585,
+    "confused": 0,
+    "learner_id": 193,
+    "mastery_log_loss": 11.20458349,
+    "mastery_minus_bkt": 0.135441905,
+    "predictions": 16,
+    "seed": 11193
+  },
+  {
+    "bkt_log_loss": 7.194049527,
+    "confused": 0,
+    "learner_id": 194,
+    "mastery_log_loss": 7.357099006,
+    "mastery_minus_bkt": 0.163049479,
+    "predictions": 16,
+    "seed": 11194
+  },
+  {
+    "bkt_log_loss": 5.591224881,
+    "confused": 0,
+    "learner_id": 195,
+    "mastery_log_loss": 5.706839099,
+    "mastery_minus_bkt": 0.115614218,
+    "predictions": 16,
+    "seed": 11195
+  },
+  {
+    "bkt_log_loss": 5.417646286,
+    "confused": 1,
+    "learner_id": 196,
+    "mastery_log_loss": 5.706839099,
+    "mastery_minus_bkt": 0.289192813,
+    "predictions": 16,
+    "seed": 11196
+  },
+  {
+    "bkt_log_loss": 10.560775725,
+    "confused": 0,
+    "learner_id": 197,
+    "mastery_log_loss": 9.659684099,
+    "mastery_minus_bkt": -0.901091626,
+    "predictions": 16,
+    "seed": 11197
+  },
+  {
+    "bkt_log_loss": 5.361477797,
+    "confused": 1,
+    "learner_id": 198,
+    "mastery_log_loss": 7.069416933,
+    "mastery_minus_bkt": 1.707939137,
+    "predictions": 16,
+    "seed": 11198
+  },
+  {
+    "bkt_log_loss": 11.847075821,
+    "confused": 1,
+    "learner_id": 199,
+    "mastery_log_loss": 13.430207542,
+    "mastery_minus_bkt": 1.583131721,
+    "predictions": 16,
+    "seed": 11199
+  },
+  {
+    "bkt_log_loss": 6.281281606,
+    "confused": 0,
+    "learner_id": 200,
+    "mastery_log_loss": 7.827102635,
+    "mastery_minus_bkt": 1.545821029,
+    "predictions": 16,
+    "seed": 11200
+  },
+  {
+    "bkt_log_loss": 8.040381403,
+    "confused": 1,
+    "learner_id": 201,
+    "mastery_log_loss": 9.18968047,
+    "mastery_minus_bkt": 1.149299067,
+    "predictions": 16,
+    "seed": 11201
+  },
+  {
+    "bkt_log_loss": 3.859658678,
+    "confused": 0,
+    "learner_id": 202,
+    "mastery_log_loss": 4.790548367,
+    "mastery_minus_bkt": 0.930889689,
+    "predictions": 16,
+    "seed": 11202
+  },
+  {
+    "bkt_log_loss": 7.374283751,
+    "confused": 1,
+    "learner_id": 203,
+    "mastery_log_loss": 7.133955454,
+    "mastery_minus_bkt": -0.240328296,
+    "predictions": 16,
+    "seed": 11203
+  },
+  {
+    "bkt_log_loss": 8.139218984,
+    "confused": 1,
+    "learner_id": 204,
+    "mastery_log_loss": 8.208851217,
+    "mastery_minus_bkt": 0.069632233,
+    "predictions": 16,
+    "seed": 11204
+  },
+  {
+    "bkt_log_loss": 4.627922839,
+    "confused": 0,
+    "learner_id": 205,
+    "mastery_log_loss": 5.419157026,
+    "mastery_minus_bkt": 0.791234187,
+    "predictions": 16,
+    "seed": 11205
+  },
+  {
+    "bkt_log_loss": 6.111030684,
+    "confused": 1,
+    "learner_id": 206,
+    "mastery_log_loss": 7.827102635,
+    "mastery_minus_bkt": 1.716071952,
+    "predictions": 16,
+    "seed": 11206
+  },
+  {
+    "bkt_log_loss": 11.489663201,
+    "confused": 0,
+    "learner_id": 207,
+    "mastery_log_loss": 11.456126516,
+    "mastery_minus_bkt": -0.033536685,
+    "predictions": 16,
+    "seed": 11207
+  },
+  {
+    "bkt_log_loss": 10.145163454,
+    "confused": 0,
+    "learner_id": 208,
+    "mastery_log_loss": 10.316692233,
+    "mastery_minus_bkt": 0.171528779,
+    "predictions": 16,
+    "seed": 11208
+  },
+  {
+    "bkt_log_loss": 6.673890626,
+    "confused": 1,
+    "learner_id": 209,
+    "mastery_log_loss": 6.846273382,
+    "mastery_minus_bkt": 0.172382756,
+    "predictions": 16,
+    "seed": 11209
+  },
+  {
+    "bkt_log_loss": 8.30595668,
+    "confused": 0,
+    "learner_id": 210,
+    "mastery_log_loss": 8.091068181,
+    "mastery_minus_bkt": -0.214888499,
+    "predictions": 16,
+    "seed": 11210
+  },
+  {
+    "bkt_log_loss": 10.803679918,
+    "confused": 0,
+    "learner_id": 211,
+    "mastery_log_loss": 10.093548681,
+    "mastery_minus_bkt": -0.710131237,
+    "predictions": 16,
+    "seed": 11211
+  },
+  {
+    "bkt_log_loss": 8.163826301,
+    "confused": 0,
+    "learner_id": 212,
+    "mastery_log_loss": 8.784215361,
+    "mastery_minus_bkt": 0.62038906,
+    "predictions": 16,
+    "seed": 11212
+  },
+  {
+    "bkt_log_loss": 6.863474934,
+    "confused": 0,
+    "learner_id": 213,
+    "mastery_log_loss": 7.762564114,
+    "mastery_minus_bkt": 0.89908918,
+    "predictions": 16,
+    "seed": 11213
+  },
+  {
+    "bkt_log_loss": 9.382189467,
+    "confused": 0,
+    "learner_id": 214,
+    "mastery_log_loss": 10.616796825,
+    "mastery_minus_bkt": 1.234607358,
+    "predictions": 16,
+    "seed": 11214
+  },
+  {
+    "bkt_log_loss": 4.404732234,
+    "confused": 0,
+    "learner_id": 215,
+    "mastery_log_loss": 4.972869924,
+    "mastery_minus_bkt": 0.568137689,
+    "predictions": 16,
+    "seed": 11215
+  },
+  {
+    "bkt_log_loss": 9.747550284,
+    "confused": 0,
+    "learner_id": 216,
+    "mastery_log_loss": 10.575974831,
+    "mastery_minus_bkt": 0.828424547,
+    "predictions": 16,
+    "seed": 11216
+  },
+  {
+    "bkt_log_loss": 8.304535022,
+    "confused": 0,
+    "learner_id": 217,
+    "mastery_log_loss": 8.889575877,
+    "mastery_minus_bkt": 0.585040856,
+    "predictions": 16,
+    "seed": 11217
+  },
+  {
+    "bkt_log_loss": 6.309007149,
+    "confused": 1,
+    "learner_id": 218,
+    "mastery_log_loss": 6.887095377,
+    "mastery_minus_bkt": 0.578088228,
+    "predictions": 16,
+    "seed": 11218
+  },
+  {
+    "bkt_log_loss": 9.982289266,
+    "confused": 0,
+    "learner_id": 219,
+    "mastery_log_loss": 9.400401501,
+    "mastery_minus_bkt": -0.581887765,
+    "predictions": 16,
+    "seed": 11219
+  },
+  {
+    "bkt_log_loss": 7.325057324,
+    "confused": 1,
+    "learner_id": 220,
+    "mastery_log_loss": 7.228021964,
+    "mastery_minus_bkt": -0.097035361,
+    "predictions": 16,
+    "seed": 11220
+  },
+  {
+    "bkt_log_loss": 7.271817923,
+    "confused": 0,
+    "learner_id": 221,
+    "mastery_log_loss": 8.155606702,
+    "mastery_minus_bkt": 0.883788779,
+    "predictions": 16,
+    "seed": 11221
+  },
+  {
+    "bkt_log_loss": 8.996342125,
+    "confused": 0,
+    "learner_id": 222,
+    "mastery_log_loss": 8.537355284,
+    "mastery_minus_bkt": -0.458986842,
+    "predictions": 16,
+    "seed": 11222
+  },
+  {
+    "bkt_log_loss": 9.76105501,
+    "confused": 1,
+    "learner_id": 223,
+    "mastery_log_loss": 8.232567743,
+    "mastery_minus_bkt": -1.528487267,
+    "predictions": 16,
+    "seed": 11223
+  },
+  {
+    "bkt_log_loss": 8.265124503,
+    "confused": 1,
+    "learner_id": 224,
+    "mastery_log_loss": 8.314211732,
+    "mastery_minus_bkt": 0.049087229,
+    "predictions": 16,
+    "seed": 11224
+  },
+  {
+    "bkt_log_loss": 7.344719776,
+    "confused": 0,
+    "learner_id": 225,
+    "mastery_log_loss": 7.985707665,
+    "mastery_minus_bkt": 0.64098789,
+    "predictions": 16,
+    "seed": 11225
+  },
+  {
+    "bkt_log_loss": 4.564098516,
+    "confused": 0,
+    "learner_id": 226,
+    "mastery_log_loss": 4.526582821,
+    "mastery_minus_bkt": -0.037515694,
+    "predictions": 16,
+    "seed": 11226
+  },
+  {
+    "bkt_log_loss": 13.820794777,
+    "confused": 0,
+    "learner_id": 227,
+    "mastery_log_loss": 13.758711609,
+    "mastery_minus_bkt": -0.062083168,
+    "predictions": 16,
+    "seed": 11227
+  },
+  {
+    "bkt_log_loss": 11.810344398,
+    "confused": 0,
+    "learner_id": 228,
+    "mastery_log_loss": 12.449378289,
+    "mastery_minus_bkt": 0.639033891,
+    "predictions": 16,
+    "seed": 11228
+  },
+  {
+    "bkt_log_loss": 6.729911842,
+    "confused": 0,
+    "learner_id": 229,
+    "mastery_log_loss": 7.133955454,
+    "mastery_minus_bkt": 0.404043612,
+    "predictions": 16,
+    "seed": 11229
+  },
+  {
+    "bkt_log_loss": 7.689442975,
+    "confused": 1,
+    "learner_id": 230,
+    "mastery_log_loss": 7.580242557,
+    "mastery_minus_bkt": -0.109200417,
+    "predictions": 16,
+    "seed": 11230
+  },
+  {
+    "bkt_log_loss": 7.306652108,
+    "confused": 0,
+    "learner_id": 231,
+    "mastery_log_loss": 8.144312695,
+    "mastery_minus_bkt": 0.837660588,
+    "predictions": 16,
+    "seed": 11231
+  },
+  {
+    "bkt_log_loss": 5.725660962,
+    "confused": 0,
+    "learner_id": 232,
+    "mastery_log_loss": 5.196013475,
+    "mastery_minus_bkt": -0.529647487,
+    "predictions": 16,
+    "seed": 11232
+  },
+  {
+    "bkt_log_loss": 7.583206802,
+    "confused": 0,
+    "learner_id": 233,
+    "mastery_log_loss": 9.436540547,
+    "mastery_minus_bkt": 1.853333745,
+    "predictions": 16,
+    "seed": 11233
+  },
+  {
+    "bkt_log_loss": 6.398778331,
+    "confused": 0,
+    "learner_id": 234,
+    "mastery_log_loss": 7.069416933,
+    "mastery_minus_bkt": 0.670638602,
+    "predictions": 16,
+    "seed": 11234
+  },
+  {
+    "bkt_log_loss": 10.485423371,
+    "confused": 0,
+    "learner_id": 235,
+    "mastery_log_loss": 9.923649645,
+    "mastery_minus_bkt": -0.561773726,
+    "predictions": 16,
+    "seed": 11235
+  },
+  {
+    "bkt_log_loss": 7.033422321,
+    "confused": 1,
+    "learner_id": 236,
+    "mastery_log_loss": 8.208851217,
+    "mastery_minus_bkt": 1.175428896,
+    "predictions": 16,
+    "seed": 11236
+  },
+  {
+    "bkt_log_loss": 6.683773989,
+    "confused": 0,
+    "learner_id": 237,
+    "mastery_log_loss": 8.091068181,
+    "mastery_minus_bkt": 1.407294192,
+    "predictions": 16,
+    "seed": 11237
+  },
+  {
+    "bkt_log_loss": 8.646650686,
+    "confused": 0,
+    "learner_id": 238,
+    "mastery_log_loss": 10.681335346,
+    "mastery_minus_bkt": 2.03468466,
+    "predictions": 16,
+    "seed": 11238
+  },
+  {
+    "bkt_log_loss": 7.069307971,
+    "confused": 0,
+    "learner_id": 239,
+    "mastery_log_loss": 7.86792463,
+    "mastery_minus_bkt": 0.798616659,
+    "predictions": 16,
+    "seed": 11239
+  },
+  {
+    "bkt_log_loss": 10.303324406,
+    "confused": 0,
+    "learner_id": 240,
+    "mastery_log_loss": 10.316692233,
+    "mastery_minus_bkt": 0.013367827,
+    "predictions": 16,
+    "seed": 11240
+  },
+  {
+    "bkt_log_loss": 10.617710185,
+    "confused": 1,
+    "learner_id": 241,
+    "mastery_log_loss": 11.415304521,
+    "mastery_minus_bkt": 0.797594336,
+    "predictions": 16,
+    "seed": 11241
+  },
+  {
+    "bkt_log_loss": 9.428482653,
+    "confused": 0,
+    "learner_id": 242,
+    "mastery_log_loss": 9.859111123,
+    "mastery_minus_bkt": 0.43062847,
+    "predictions": 16,
+    "seed": 11242
+  },
+  {
+    "bkt_log_loss": 4.629204996,
+    "confused": 0,
+    "learner_id": 243,
+    "mastery_log_loss": 5.419157026,
+    "mastery_minus_bkt": 0.789952031,
+    "predictions": 16,
+    "seed": 11243
+  },
+  {
+    "bkt_log_loss": 5.176438048,
+    "confused": 0,
+    "learner_id": 244,
+    "mastery_log_loss": 5.642300578,
+    "mastery_minus_bkt": 0.465862529,
+    "predictions": 16,
+    "seed": 11244
+  },
+  {
+    "bkt_log_loss": 6.426668437,
+    "confused": 0,
+    "learner_id": 245,
+    "mastery_log_loss": 7.198493976,
+    "mastery_minus_bkt": 0.771825538,
+    "predictions": 16,
+    "seed": 11245
+  },
+  {
+    "bkt_log_loss": 6.581752098,
+    "confused": 1,
+    "learner_id": 246,
+    "mastery_log_loss": 6.846273382,
+    "mastery_minus_bkt": 0.264521284,
+    "predictions": 16,
+    "seed": 11246
+  },
+  {
+    "bkt_log_loss": 5.061516703,
+    "confused": 0,
+    "learner_id": 247,
+    "mastery_log_loss": 5.459979021,
+    "mastery_minus_bkt": 0.398462318,
+    "predictions": 16,
+    "seed": 11247
+  },
+  {
+    "bkt_log_loss": 5.750397729,
+    "confused": 1,
+    "learner_id": 248,
+    "mastery_log_loss": 6.910811903,
+    "mastery_minus_bkt": 1.160414174,
+    "predictions": 16,
+    "seed": 11248
+  },
+  {
+    "bkt_log_loss": 9.669183373,
+    "confused": 0,
+    "learner_id": 249,
+    "mastery_log_loss": 10.616796825,
+    "mastery_minus_bkt": 0.947613452,
+    "predictions": 16,
+    "seed": 11249
+  },
+  {
+    "bkt_log_loss": 9.543127412,
+    "confused": 1,
+    "learner_id": 250,
+    "mastery_log_loss": 9.18968047,
+    "mastery_minus_bkt": -0.353446942,
+    "predictions": 16,
+    "seed": 11250
+  },
+  {
+    "bkt_log_loss": 9.241862094,
+    "confused": 0,
+    "learner_id": 251,
+    "mastery_log_loss": 9.700506093,
+    "mastery_minus_bkt": 0.458643999,
+    "predictions": 16,
+    "seed": 11251
+  },
+  {
+    "bkt_log_loss": 7.529182949,
+    "confused": 0,
+    "learner_id": 252,
+    "mastery_log_loss": 8.678854846,
+    "mastery_minus_bkt": 1.149671896,
+    "predictions": 16,
+    "seed": 11252
+  },
+  {
+    "bkt_log_loss": 5.555460911,
+    "confused": 0,
+    "learner_id": 253,
+    "mastery_log_loss": 6.833850862,
+    "mastery_minus_bkt": 1.278389951,
+    "predictions": 16,
+    "seed": 11253
+  },
+  {
+    "bkt_log_loss": 7.4461329,
+    "confused": 0,
+    "learner_id": 254,
+    "mastery_log_loss": 8.848753883,
+    "mastery_minus_bkt": 1.402620983,
+    "predictions": 16,
+    "seed": 11254
+  },
+  {
+    "bkt_log_loss": 8.57804411,
+    "confused": 0,
+    "learner_id": 255,
+    "mastery_log_loss": 9.412824021,
+    "mastery_minus_bkt": 0.834779911,
+    "predictions": 16,
+    "seed": 11255
+  }
+]

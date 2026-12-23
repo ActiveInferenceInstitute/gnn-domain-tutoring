@@ -1,0 +1,52 @@
+"""Pinned parameters for the Study 11 synthetic tutoring pilot."""
+
+from __future__ import annotations
+
+N_LEARNERS = 256
+N_TRAIN = 128
+N_EVAL = 128
+TRIALS_PER_SKILL = 12
+SKILLS = (1, 2)
+WARMUP_TRIALS = 4
+MASTERY_WINDOW = 4
+
+RESPONSE_SEED_BASE = 11000
+SIM_SEED_BASE = 51000
+
+# Synthetic response-stream generator (BKT-style two-skill HMM with a latent
+# confusable misconception on skill 2).
+INIT_RANGE = (0.15, 0.75)
+SKILL2_BASE = 0.20
+SKILL2_TRANSFER = 0.50
+SKILL2_NOISE = 0.20
+CONFUSED_PROBABILITY = 0.25
+LEARN_SKILL1 = 0.18
+LEARN_SKILL2 = 0.14
+LEARN_SKILL2_CONFUSED = 0.08
+FORGET = 0.02
+SLIP = 0.10
+GUESS = 0.20
+GUESS_CONFUSED_SKILL2 = 0.05
+
+# BKT fit grid on training learners.
+BKT_INIT_GRID = (0.2, 0.4, 0.6, 0.8)
+BKT_TRANSIT_GRID = (0.05, 0.1, 0.2, 0.3, 0.4)
+BKT_GUESS_GRID = (0.05, 0.1, 0.2, 0.3)
+BKT_SLIP_GRID = (0.05, 0.1, 0.2, 0.3)
+
+# Synthetic tutoring simulation.
+SIM_LEARNERS = 256
+TEACH_SESSIONS = 8
+TOTAL_SESSIONS = 12
+RETENTION_GAP = 6
+TEACH_GAIN_SKILL1 = 0.18
+TEACH_GAIN_SKILL2 = 0.18
+TEACH_GAIN_SKILL2_CONFUSED = 0.12
+ADAPTIVE_MODEL_GAIN = 0.16
+ADAPTIVE_TEST_SLIP = 0.10
+ADAPTIVE_TEST_GUESS = 0.20
+ADAPTIVE_TEST_GUESS_CONFUSED_SKILL2 = 0.05
+POLICIES = ("wait", "teach_fixed", "test_teach_adaptive")
+
+T_CRIT_DF127 = 1.9791241099
+T_CRIT_DF255 = 1.9692717020

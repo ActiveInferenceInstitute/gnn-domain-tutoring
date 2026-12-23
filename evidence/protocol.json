@@ -1,0 +1,95 @@
+{
+  "date": "2026-12-22",
+  "limitations": [
+    "Synthetic learner streams and simulation; no versioned ASSISTments or other empirical learner records were used.",
+    "Two skills and one confusable misconception only; response benchmark fits a two-state BKT without explicit misconception state.",
+    "Tutoring action effects are modeled, not estimated from observational logs; causal tutoring claims remain deferred.",
+    "Retention gap has forgetting removed by design; no learner-level demographics or clustering beyond synthetic learner IDs."
+  ],
+  "release_boundary": "Local exploratory synthetic pilot only. No remote writes, publication, merge or deposit. No tutoring effect or empirical learner claim.",
+  "response_benchmark": {
+    "bkt_fit_grid": {
+      "p_guess": [
+        0.05,
+        0.1,
+        0.2,
+        0.3
+      ],
+      "p_init": [
+        0.2,
+        0.4,
+        0.6,
+        0.8
+      ],
+      "p_slip": [
+        0.05,
+        0.1,
+        0.2,
+        0.3
+      ],
+      "p_transit": [
+        0.05,
+        0.1,
+        0.2,
+        0.3,
+        0.4
+      ]
+    },
+    "evaluation_learners": 128,
+    "generator": {
+      "confused_probability": 0.25,
+      "forget": 0.02,
+      "guess": 0.2,
+      "guess_confused_skill2": 0.05,
+      "initial_mastery_range": [
+        0.15,
+        0.75
+      ],
+      "learn_skill1": 0.18,
+      "learn_skill2": 0.14,
+      "learn_skill2_confused": 0.08,
+      "skill2_base": 0.2,
+      "skill2_noise": 0.2,
+      "skill2_transfer": 0.5,
+      "slip": 0.1
+    },
+    "learners": 256,
+    "mastery_rule": {
+      "probability": "(correct_last_window + 1) / (window_n + 2), clipped [0.02, 0.98]",
+      "window": 4
+    },
+    "seed_base": 11000,
+    "skills": [
+      1,
+      2
+    ],
+    "split": "learner-disjoint: learner_id 0..127 train, 128..255 held-out evaluation",
+    "time_order": "skill 1 trials followed by skill 2 trials in each learner stream; both predictors replay the identical response stream",
+    "train_learners": 128,
+    "trials_per_skill": 12,
+    "warmup_trials": 4
+  },
+  "schema": "tutoring-pilot-protocol/v1",
+  "study": "Deferred Study 11: Tutoring and curriculum design",
+  "tutoring_simulation": {
+    "adaptive_model_gain": 0.16,
+    "adaptive_test_guess": 0.2,
+    "adaptive_test_guess_confused_skill2": 0.05,
+    "adaptive_test_slip": 0.1,
+    "forgetting_removed": true,
+    "learners": 256,
+    "policies": {
+      "teach_fixed": "8 teaching sessions alternating skills 1/2 (4 each), then 4 wait sessions; total 12 sessions",
+      "test_teach_adaptive": "4 tests (2 per skill), then 8 adaptive teaching sessions targeted to lower posterior-estimated mastery; total 12 sessions, teaching time 8 equal to teach_fixed",
+      "wait": "12 wait sessions, no teaching; baseline"
+    },
+    "retention_gap_sessions": 6,
+    "retention_measure": "retained_mastery = mean of final skill1/skill2 mastery after the no-forgetting gap; expected_retention_score = expected correctness on a mixed two-skill assessment",
+    "seed_base": 51000,
+    "teach_gain_skill1": 0.18,
+    "teach_gain_skill2": 0.18,
+    "teach_gain_skill2_confused": 0.12,
+    "teaching_sessions_fixed_and_adaptive": 8,
+    "total_sessions": 12
+  }
+}

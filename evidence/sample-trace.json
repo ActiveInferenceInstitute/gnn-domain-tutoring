@@ -1,0 +1,358 @@
+{
+  "evaluation_learner": {
+    "confused": false,
+    "learner_id": 128,
+    "responses": [
+      {
+        "correct": 0,
+        "skill": 1
+      },
+      {
+        "correct": 0,
+        "skill": 1
+      },
+      {
+        "correct": 0,
+        "skill": 1
+      },
+      {
+        "correct": 0,
+        "skill": 1
+      },
+      {
+        "correct": 0,
+        "skill": 1
+      },
+      {
+        "correct": 1,
+        "skill": 1
+      },
+      {
+        "correct": 1,
+        "skill": 1
+      },
+      {
+        "correct": 1,
+        "skill": 1
+      },
+      {
+        "correct": 0,
+        "skill": 1
+      },
+      {
+        "correct": 0,
+        "skill": 1
+      },
+      {
+        "correct": 1,
+        "skill": 1
+      },
+      {
+        "correct": 0,
+        "skill": 1
+      },
+      {
+        "correct": 1,
+        "skill": 2
+      },
+      {
+        "correct": 1,
+        "skill": 2
+      },
+      {
+        "correct": 1,
+        "skill": 2
+      },
+      {
+        "correct": 1,
+        "skill": 2
+      },
+      {
+        "correct": 1,
+        "skill": 2
+      },
+      {
+        "correct": 1,
+        "skill": 2
+      },
+      {
+        "correct": 0,
+        "skill": 2
+      },
+      {
+        "correct": 1,
+        "skill": 2
+      },
+      {
+        "correct": 0,
+        "skill": 2
+      },
+      {
+        "correct": 1,
+        "skill": 2
+      },
+      {
+        "correct": 1,
+        "skill": 2
+      },
+      {
+        "correct": 1,
+        "skill": 2
+      }
+    ],
+    "seed": 11128
+  },
+  "policy_action_traces": {
+    "teach_fixed": {
+      "actions": [
+        {
+          "action": "teach",
+          "skill": 1
+        },
+        {
+          "action": "teach",
+          "skill": 2
+        },
+        {
+          "action": "teach",
+          "skill": 1
+        },
+        {
+          "action": "teach",
+          "skill": 2
+        },
+        {
+          "action": "teach",
+          "skill": 1
+        },
+        {
+          "action": "teach",
+          "skill": 2
+        },
+        {
+          "action": "teach",
+          "skill": 1
+        },
+        {
+          "action": "teach",
+          "skill": 2
+        },
+        {
+          "action": "wait",
+          "skill": 0
+        },
+        {
+          "action": "wait",
+          "skill": 0
+        },
+        {
+          "action": "wait",
+          "skill": 0
+        },
+        {
+          "action": "wait",
+          "skill": 0
+        },
+        {
+          "action": "gap",
+          "skill": 0
+        },
+        {
+          "action": "gap",
+          "skill": 0
+        },
+        {
+          "action": "gap",
+          "skill": 0
+        },
+        {
+          "action": "gap",
+          "skill": 0
+        },
+        {
+          "action": "gap",
+          "skill": 0
+        },
+        {
+          "action": "gap",
+          "skill": 0
+        }
+      ],
+      "final_m1": 0.658667849,
+      "final_m2": 0.713114077,
+      "teaching_sessions": 8,
+      "test_sessions": 0,
+      "wait_sessions": 4
+    },
+    "test_teach_adaptive": {
+      "actions": [
+        {
+          "action": "test",
+          "skill": 1
+        },
+        {
+          "action": "test",
+          "skill": 1
+        },
+        {
+          "action": "test",
+          "skill": 2
+        },
+        {
+          "action": "test",
+          "skill": 2
+        },
+        {
+          "action": "teach",
+          "skill": 1
+        },
+        {
+          "action": "teach",
+          "skill": 1
+        },
+        {
+          "action": "teach",
+          "skill": 1
+        },
+        {
+          "action": "teach",
+          "skill": 2
+        },
+        {
+          "action": "teach",
+          "skill": 1
+        },
+        {
+          "action": "teach",
+          "skill": 2
+        },
+        {
+          "action": "teach",
+          "skill": 1
+        },
+        {
+          "action": "teach",
+          "skill": 2
+        },
+        {
+          "action": "gap",
+          "skill": 0
+        },
+        {
+          "action": "gap",
+          "skill": 0
+        },
+        {
+          "action": "gap",
+          "skill": 0
+        },
+        {
+          "action": "gap",
+          "skill": 0
+        },
+        {
+          "action": "gap",
+          "skill": 0
+        },
+        {
+          "action": "gap",
+          "skill": 0
+        }
+      ],
+      "final_m1": 0.720107636,
+      "final_m2": 0.67399327,
+      "teaching_sessions": 8,
+      "test_sessions": 4,
+      "wait_sessions": 0
+    },
+    "wait": {
+      "actions": [
+        {
+          "action": "wait",
+          "skill": 0
+        },
+        {
+          "action": "wait",
+          "skill": 0
+        },
+        {
+          "action": "wait",
+          "skill": 0
+        },
+        {
+          "action": "wait",
+          "skill": 0
+        },
+        {
+          "action": "wait",
+          "skill": 0
+        },
+        {
+          "action": "wait",
+          "skill": 0
+        },
+        {
+          "action": "wait",
+          "skill": 0
+        },
+        {
+          "action": "wait",
+          "skill": 0
+        },
+        {
+          "action": "wait",
+          "skill": 0
+        },
+        {
+          "action": "wait",
+          "skill": 0
+        },
+        {
+          "action": "wait",
+          "skill": 0
+        },
+        {
+          "action": "wait",
+          "skill": 0
+        },
+        {
+          "action": "gap",
+          "skill": 0
+        },
+        {
+          "action": "gap",
+          "skill": 0
+        },
+        {
+          "action": "gap",
+          "skill": 0
+        },
+        {
+          "action": "gap",
+          "skill": 0
+        },
+        {
+          "action": "gap",
+          "skill": 0
+        },
+        {
+          "action": "gap",
+          "skill": 0
+        }
+      ],
+      "final_m1": 0.245043744,
+      "final_m2": 0.521613903,
+      "teaching_sessions": 0,
+      "test_sessions": 0,
+      "wait_sessions": 12
+    }
+  },
+  "schema": "tutoring-sample-trace/v1",
+  "simulation_learner": {
+    "confused": true,
+    "initial_m1": 0.245043744,
+    "initial_m2": 0.521613903,
+    "learner_id": 0,
+    "seed": 51000
+  }
+}

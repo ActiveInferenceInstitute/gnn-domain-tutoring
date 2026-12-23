@@ -1,0 +1,207 @@
+{
+  "fits": {
+    "1": {
+      "p_guess": 0.3,
+      "p_init": 0.4,
+      "p_slip": 0.05,
+      "p_transit": 0.1,
+      "train_nll": 816.0123453956868
+    },
+    "2": {
+      "p_guess": 0.2,
+      "p_init": 0.4,
+      "p_slip": 0.1,
+      "p_transit": 0.05,
+      "train_nll": 784.8461006720327
+    }
+  },
+  "gate_checks": {
+    "bkt_fit_completed_for_two_skills": true,
+    "equal_teaching_time_fixed_adaptive": true,
+    "equal_total_sessions_all_policies": true,
+    "eval_learners": 128,
+    "forgetting_removed_in_retention_gap": true,
+    "learner_disjoint_split": true,
+    "pilot_gate_satisfied": true,
+    "response_predictions_finite": true,
+    "same_response_stream_replayed": true,
+    "train_learners": 128,
+    "wait_control_has_zero_teaching": true
+  },
+  "response_benchmark": {
+    "ci95_high": 0.632972605,
+    "ci95_low": 0.372536868,
+    "mastery_higher_than_bkt_learners": 96,
+    "mastery_lower_than_bkt_learners": 32,
+    "mean_bkt_log_loss": 7.858047521,
+    "mean_bkt_per_prediction": 0.49112797,
+    "mean_mastery_log_loss": 8.360802258,
+    "mean_mastery_minus_bkt": 0.502754736,
+    "mean_mastery_per_prediction": 0.522550141,
+    "n_eval_learners": 128,
+    "predictions_per_learner": 16,
+    "se": 0.065795706,
+    "tied_learners": 0
+  },
+  "schema": "tutoring-pilot-analysis/v1",
+  "tutoring_simulation": {
+    "by_policy": {
+      "teach_fixed": {
+        "mean_expected_retention_score": 0.703507008,
+        "mean_retained_mastery": 0.730477698,
+        "mean_retention_gain": 0.298203467,
+        "n": 256,
+        "teaching_sessions_values": [
+          8
+        ],
+        "test_sessions_values": [
+          0
+        ],
+        "total_sessions_values": [
+          12
+        ],
+        "wait_sessions_values": [
+          4
+        ]
+      },
+      "test_teach_adaptive": {
+        "mean_expected_retention_score": 0.697667272,
+        "mean_retained_mastery": 0.721793125,
+        "mean_retention_gain": 0.289518894,
+        "n": 256,
+        "teaching_sessions_values": [
+          8
+        ],
+        "test_sessions_values": [
+          4
+        ],
+        "total_sessions_values": [
+          12
+        ],
+        "wait_sessions_values": [
+          0
+        ]
+      },
+      "wait": {
+        "mean_expected_retention_score": 0.4895397,
+        "mean_retained_mastery": 0.432274231,
+        "mean_retention_gain": 0.0,
+        "n": 256,
+        "teaching_sessions_values": [
+          0
+        ],
+        "test_sessions_values": [
+          0
+        ],
+        "total_sessions_values": [
+          12
+        ],
+        "wait_sessions_values": [
+          12
+        ]
+      }
+    },
+    "pairwise": {
+      "teach_fixed_minus_wait": {
+        "expected_retention_score": {
+          "ci95_high": 0.220750782,
+          "ci95_low": 0.207183833,
+          "learners_left_higher": 256,
+          "learners_left_lower": 0,
+          "learners_tied": 0,
+          "left": "teach_fixed",
+          "left_mean": 0.703507008,
+          "mean_difference_left_minus_right": 0.213967308,
+          "metric": "expected_retention_score",
+          "n": 256,
+          "right": "wait",
+          "right_mean": 0.4895397,
+          "se": 0.003444661
+        },
+        "retained_mastery": {
+          "ci95_high": 0.307852165,
+          "ci95_low": 0.288554768,
+          "learners_left_higher": 256,
+          "learners_left_lower": 0,
+          "learners_tied": 0,
+          "left": "teach_fixed",
+          "left_mean": 0.730477698,
+          "mean_difference_left_minus_right": 0.298203467,
+          "metric": "retained_mastery",
+          "n": 256,
+          "right": "wait",
+          "right_mean": 0.432274231,
+          "se": 0.004899628
+        }
+      },
+      "test_teach_adaptive_minus_teach_fixed": {
+        "expected_retention_score": {
+          "ci95_high": -0.004395739,
+          "ci95_low": -0.007283732,
+          "learners_left_higher": 37,
+          "learners_left_lower": 129,
+          "learners_tied": 90,
+          "left": "test_teach_adaptive",
+          "left_mean": 0.697667272,
+          "mean_difference_left_minus_right": -0.005839736,
+          "metric": "expected_retention_score",
+          "n": 256,
+          "right": "teach_fixed",
+          "right_mean": 0.703507008,
+          "se": 0.000733264
+        },
+        "retained_mastery": {
+          "ci95_high": -0.006616064,
+          "ci95_low": -0.010753083,
+          "learners_left_higher": 37,
+          "learners_left_lower": 129,
+          "learners_tied": 90,
+          "left": "test_teach_adaptive",
+          "left_mean": 0.721793125,
+          "mean_difference_left_minus_right": -0.008684573,
+          "metric": "retained_mastery",
+          "n": 256,
+          "right": "teach_fixed",
+          "right_mean": 0.730477698,
+          "se": 0.001050393
+        }
+      },
+      "test_teach_adaptive_minus_wait": {
+        "expected_retention_score": {
+          "ci95_high": 0.214956124,
+          "ci95_low": 0.20129902,
+          "learners_left_higher": 256,
+          "learners_left_lower": 0,
+          "learners_tied": 0,
+          "left": "test_teach_adaptive",
+          "left_mean": 0.697667272,
+          "mean_difference_left_minus_right": 0.208127572,
+          "metric": "expected_retention_score",
+          "n": 256,
+          "right": "wait",
+          "right_mean": 0.4895397,
+          "se": 0.003467552
+        },
+        "retained_mastery": {
+          "ci95_high": 0.299154449,
+          "ci95_low": 0.279883338,
+          "learners_left_higher": 256,
+          "learners_left_lower": 0,
+          "learners_tied": 0,
+          "left": "test_teach_adaptive",
+          "left_mean": 0.721793125,
+          "mean_difference_left_minus_right": 0.289518894,
+          "metric": "retained_mastery",
+          "n": 256,
+          "right": "wait",
+          "right_mean": 0.432274231,
+          "se": 0.004892954
+        }
+      }
+    }
+  },
+  "unit_of_analysis": {
+    "response_benchmark": "held-out learner (128), paired BKT vs mastery log loss",
+    "tutoring_simulation": "synthetic learner (256), paired policies under equal teaching time"
+  }
+}

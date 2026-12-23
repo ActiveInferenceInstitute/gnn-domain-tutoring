@@ -1,0 +1,36 @@
+{
+  "code_files": {
+    "__init__.py": "e2fa0804a17966d81143b9b1870ed11b114976763f7cb3048d68d18b50d6e0fa",
+    "config.py": "b1c7aa19926841dd136006e36e84137cf5b186ba95f824df21aea2c112f34e73",
+    "core.py": "312ba8194a1d54570e9a9fe5011737283bd2fa4dc2ec73ab83c48ee2bcb840c2",
+    "study.py": "0e175f78bf019a02495cae9a3383a6c78c000e00fc27b56522e94a8f05b11d29"
+  },
+  "created_by": "tutoring_study.study",
+  "evidence_files": {
+    "analysis.json": {
+      "bytes": 6105,
+      "sha256": "66d82003a0535cebd73fb0478918a46404d606bdaafb2d7c9d4860bcd37ff701"
+    },
+    "bkt-eval-results.json": {
+      "bytes": 25647,
+      "sha256": "b5b4a8c4def3ea11855c26c989c91387522da9f8f8fd068e351725cacaa340fb"
+    },
+    "protocol.json": {
+      "bytes": 3221,
+      "sha256": "c40f2347bc4e89638014019bab64ebff5f54639595ac671ab42b78f9b877e3e5"
+    },
+    "report.md": {
+      "bytes": 2791,
+      "sha256": "7bb72fcae3dc10200f63afa8ed0eef0398f1376b27a9ce56dae2901c57fb8828"
+    },
+    "sample-trace.json": {
+      "bytes": 6114,
+      "sha256": "8c3c39f05eef8a8f435d342cf4277401eeb64087e2fad77ff14578511ab5e2c8"
+    },
+    "simulation-results.json": {
+      "bytes": 307900,
+      "sha256": "546ca8c2711082b9fb71708cde6b015ff41585053f4a07d1d20f5b72504b7b99"
+    }
+  },
+  "schema": "tutoring-manifest/v1"
+}

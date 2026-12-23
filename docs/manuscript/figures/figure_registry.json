@@ -1,0 +1,41 @@
+{
+  "schema_version": "template-infrastructure-figure-registry-v1",
+  "figures": [
+    {
+      "filename": "design.png",
+      "caption": "Design at a glance for this study: data anchor, mechanism, comparison and gate checks.",
+      "label": "fig:design",
+      "metadata": {
+        "alt_text": "Design at a glance for this study: data anchor, mechanism, comparison and gate checks."
+      },
+      "generated_by": "scripts/illustrate.py"
+    },
+    {
+      "filename": "results.png",
+      "caption": "Primary comparison from the committed evidence summary for this study.",
+      "label": "fig:results",
+      "metadata": {
+        "alt_text": "Primary comparison from the committed evidence summary for this study."
+      },
+      "generated_by": "scripts/illustrate.py"
+    },
+    {
+      "filename": "sensitivity.png",
+      "caption": "Secondary or sensitivity comparison from the committed evidence summary.",
+      "label": "fig:sensitivity",
+      "metadata": {
+        "alt_text": "Secondary or sensitivity comparison from the committed evidence summary."
+      },
+      "generated_by": "scripts/illustrate.py"
+    },
+    {
+      "filename": "checks.png",
+      "caption": "Gate checks and evidence verification summary for the committed local pilot.",
+      "label": "fig:checks",
+      "metadata": {
+        "alt_text": "Gate checks and evidence verification summary for the committed local pilot."
+      },
+      "generated_by": "scripts/illustrate.py"
+    }
+  ]
+}

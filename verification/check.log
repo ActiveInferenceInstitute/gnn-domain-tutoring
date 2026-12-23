@@ -1,0 +1,14 @@
+test_bkt_fit_is_deterministic_and_finite (test_core.TutoringCoreTests.test_bkt_fit_is_deterministic_and_finite) ... ok
+test_generation_and_learner_disjoint_split (test_core.TutoringCoreTests.test_generation_and_learner_disjoint_split) ... ok
+test_generation_deterministic (test_core.TutoringCoreTests.test_generation_deterministic) ... ok
+test_response_benchmark_shape (test_core.TutoringCoreTests.test_response_benchmark_shape) ... ok
+test_simulation_action_budgets (test_core.TutoringCoreTests.test_simulation_action_budgets) ... ok
+test_simulation_rows (test_core.TutoringCoreTests.test_simulation_rows) ... ok
+test_skill_sequence_and_predictors_replay_same_stream (test_core.TutoringCoreTests.test_skill_sequence_and_predictors_replay_same_stream) ... ok
+test_generate_evidence_and_replay_files (test_study.TutoringStudyTests.test_generate_evidence_and_replay_files) ... ok
+test_protocol_declares_synthetic_split_and_gate (test_study.TutoringStudyTests.test_protocol_declares_synthetic_split_and_gate) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.501s
+
+OK
