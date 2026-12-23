@@ -1,0 +1,117 @@
+{
+  "title": "Tutoring and curriculum design: should a tutor teach, test or wait?",
+  "question": "Should a tutor teach, test or wait?",
+  "slug": "tutoring",
+  "category": "Education",
+  "headlines": [
+    "Learner-held-out response log loss (128 learners, 16 predictions each):"
+  ],
+  "design": {
+    "data": "**Learner-disjoint response benchmark:** 256 synthetic learners (128 train, **BKT fit:** deterministic grid search on the 128 training learners for each",
+    "mechanism": "Infer mastery, forgetting and misconceptions from answers, latency if available and hints. Offer a probe, explanation, practice or delayed review. Prefer retained learning per learner-minute.",
+    "comparison": "Compare Bayesian knowledge tracing and a mastery rule on future response log loss using learner-held-out sequences. In simulation compare delayed retention under equal teaching time. Remove forgetting.",
+    "gate": "Proceed once a learner-disjoint time-ordered split and mastery baseline can replay the same response stream. Defer claims about tutoring effects until controlled action variation and delayed retention outcomes are available."
+  },
+  "gate_lines": [
+    "bkt_fit_completed_for_two_skills: True",
+    "equal_teaching_time_fixed_adaptive: True",
+    "equal_total_sessions_all_policies: True",
+    "eval_learners: 128",
+    "forgetting_removed_in_retention_gap: True",
+    "learner_disjoint_split: True",
+    "pilot_gate_satisfied: True"
+  ],
+  "footer": "Release a prerequisite graph and a trace of why each item was selected. Logged choices cannot identify the effect of tutoring actions absent from the records. Reserve causal claims for controlled eval",
+  "alt": "Graphical abstract. Should a tutor teach, test or wait?. Learner-held-out response log loss (128 learners, 16 predictions each):. Scope: Release a prerequisite graph and a trace of why each item was selected. Logged choices cannot identify the effect of tutoring actions absent from the records. Reserve causal claims for controlled eval",
+  "primary": {
+    "heading": "Fitted BKT parameters",
+    "header": [
+      "Skill",
+      "p_init",
+      "p_transit",
+      "p_guess",
+      "p_slip",
+      "Train NLL"
+    ],
+    "rows": [
+      [
+        "1",
+        "0.4",
+        "0.1",
+        "0.3",
+        "0.05",
+        "816.012"
+      ],
+      [
+        "2",
+        "0.4",
+        "0.05",
+        "0.2",
+        "0.1",
+        "784.846"
+      ]
+    ]
+  },
+  "secondary": {
+    "heading": "Paired retention differences (left minus right across 256 learners)",
+    "header": [
+      "Pair",
+      "Metric",
+      "Left",
+      "Right",
+      "Difference",
+      "95% t CI"
+    ],
+    "rows": [
+      [
+        "test_teach_adaptive_minus_teach_fixed",
+        "retained_mastery",
+        "0.7218",
+        "0.7305",
+        "-0.0087",
+        "[-0.0108, -0.0066]"
+      ],
+      [
+        "test_teach_adaptive_minus_teach_fixed",
+        "expected_retention_score",
+        "0.6977",
+        "0.7035",
+        "-0.0058",
+        "[-0.0073, -0.0044]"
+      ],
+      [
+        "test_teach_adaptive_minus_wait",
+        "retained_mastery",
+        "0.7218",
+        "0.4323",
+        "+0.2895",
+        "[+0.2799, +0.2992]"
+      ],
+      [
+        "test_teach_adaptive_minus_wait",
+        "expected_retention_score",
+        "0.6977",
+        "0.4895",
+        "+0.2081",
+        "[+0.2013, +0.2150]"
+      ],
+      [
+        "teach_fixed_minus_wait",
+        "retained_mastery",
+        "0.7305",
+        "0.4323",
+        "+0.2982",
+        "[+0.2886, +0.3079]"
+      ],
+      [
+        "teach_fixed_minus_wait",
+        "expected_retention_score",
+        "0.7035",
+        "0.4895",
+        "+0.2140",
+        "[+0.2072, +0.2208]"
+      ]
+    ]
+  },
+  "short": "tutoring"
+}

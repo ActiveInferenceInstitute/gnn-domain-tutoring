@@ -1,0 +1,288 @@
+{
+  "code_files_sha256": {
+    "run.sh": "1c53d67110aa4696deeb1da591c704d0a0a67dcded99f306a8f00236966af492",
+    "tests/test_core.py": "e2602ba285ea89ed7d02f18a8e07b75de602151689dc45110468aeb95d5e9639",
+    "tests/test_study.py": "f3523d013971c99773d46d71280bb2277d578d26eab174d05c18d7bb9b05b4b7",
+    "tools/make_receipt.py": "38dab924e9d5000b37effe097374526b5349f45475fdb165c93dcf3382636d71",
+    "tutoring_study/__init__.py": "e2fa0804a17966d81143b9b1870ed11b114976763f7cb3048d68d18b50d6e0fa",
+    "tutoring_study/config.py": "b1c7aa19926841dd136006e36e84137cf5b186ba95f824df21aea2c112f34e73",
+    "tutoring_study/core.py": "312ba8194a1d54570e9a9fe5011737283bd2fa4dc2ec73ab83c48ee2bcb840c2",
+    "tutoring_study/study.py": "0e175f78bf019a02495cae9a3383a6c78c000e00fc27b56522e94a8f05b11d29"
+  },
+  "data": {
+    "eval_learners": 128,
+    "learners": 256,
+    "seed_bases": {
+      "response": 11000,
+      "simulation": 51000
+    },
+    "simulation_learners": 256,
+    "source": "pinned in-code synthetic learner streams and simulation seeds",
+    "train_learners": 128
+  },
+  "deferred_rank": 11,
+  "evidence": {
+    "files_sha256": {
+      "analysis.json": "66d82003a0535cebd73fb0478918a46404d606bdaafb2d7c9d4860bcd37ff701",
+      "bkt-eval-results.json": "b5b4a8c4def3ea11855c26c989c91387522da9f8f8fd068e351725cacaa340fb",
+      "protocol.json": "c40f2347bc4e89638014019bab64ebff5f54639595ac671ab42b78f9b877e3e5",
+      "report.md": "7bb72fcae3dc10200f63afa8ed0eef0398f1376b27a9ce56dae2901c57fb8828",
+      "sample-trace.json": "8c3c39f05eef8a8f435d342cf4277401eeb64087e2fad77ff14578511ab5e2c8",
+      "simulation-results.json": "546ca8c2711082b9fb71708cde6b015ff41585053f4a07d1d20f5b72504b7b99"
+    },
+    "manifest": "evidence/manifest.json",
+    "manifest_sha256": "313e3b06713a0f06b821fab7a73a88f5e2c086e6de0fc0d88d2c229b87544f47",
+    "replay": {
+      "command": "PYTHON=python3.13 sh run.sh verify",
+      "evidence_files_checked": 6,
+      "log": "verification/replay.log",
+      "log_sha256": "a2b04dcb1e151b0ca8c7e8a35e2109f1fbe6c5b78c4d8b741166c4cb15ea53f0",
+      "ok": true,
+      "replayed_files": 6
+    },
+    "study_run_log": "verification/study.log",
+    "study_run_log_sha256": "eb27ee912577a555f378982c8e61e29f6fd7b902a9c7be198a15e810a9fa37b2"
+  },
+  "gate_checks": {
+    "bkt_fit_completed_for_two_skills": true,
+    "equal_teaching_time_fixed_adaptive": true,
+    "equal_total_sessions_all_policies": true,
+    "eval_learners": 128,
+    "forgetting_removed_in_retention_gap": true,
+    "learner_disjoint_split": true,
+    "pilot_gate_satisfied": true,
+    "response_predictions_finite": true,
+    "same_response_stream_replayed": true,
+    "train_learners": 128,
+    "wait_control_has_zero_teaching": true
+  },
+  "id": "11",
+  "name": "gnn-deferred-11-tutoring",
+  "promotion_gate": {
+    "empirical_tutoring_claims": "deferred",
+    "local_equal_teaching_time_simulation": true,
+    "local_forgetting_removed": true,
+    "local_learner_disjoint_split": true,
+    "local_mastery_baseline_same_stream": true,
+    "local_synthetic_gate_satisfied": true,
+    "original_deferred_entry_modified": false
+  },
+  "python": "3.13.18",
+  "release": {
+    "merged": false,
+    "public_release": false,
+    "remote_actions": "none",
+    "state": "local exploratory candidate, unreleased",
+    "uploaded": false
+  },
+  "results": {
+    "fits": {
+      "1": {
+        "p_guess": 0.3,
+        "p_init": 0.4,
+        "p_slip": 0.05,
+        "p_transit": 0.1,
+        "train_nll": 816.0123453956868
+      },
+      "2": {
+        "p_guess": 0.2,
+        "p_init": 0.4,
+        "p_slip": 0.1,
+        "p_transit": 0.05,
+        "train_nll": 784.8461006720327
+      }
+    },
+    "response_benchmark": {
+      "ci95_high": 0.632972605,
+      "ci95_low": 0.372536868,
+      "mastery_higher_than_bkt_learners": 96,
+      "mastery_lower_than_bkt_learners": 32,
+      "mean_bkt_log_loss": 7.858047521,
+      "mean_bkt_per_prediction": 0.49112797,
+      "mean_mastery_log_loss": 8.360802258,
+      "mean_mastery_minus_bkt": 0.502754736,
+      "mean_mastery_per_prediction": 0.522550141,
+      "n_eval_learners": 128,
+      "predictions_per_learner": 16,
+      "se": 0.065795706,
+      "tied_learners": 0
+    },
+    "tutoring_simulation": {
+      "by_policy": {
+        "teach_fixed": {
+          "mean_expected_retention_score": 0.703507008,
+          "mean_retained_mastery": 0.730477698,
+          "mean_retention_gain": 0.298203467,
+          "n": 256,
+          "teaching_sessions_values": [
+            8
+          ],
+          "test_sessions_values": [
+            0
+          ],
+          "total_sessions_values": [
+            12
+          ],
+          "wait_sessions_values": [
+            4
+          ]
+        },
+        "test_teach_adaptive": {
+          "mean_expected_retention_score": 0.697667272,
+          "mean_retained_mastery": 0.721793125,
+          "mean_retention_gain": 0.289518894,
+          "n": 256,
+          "teaching_sessions_values": [
+            8
+          ],
+          "test_sessions_values": [
+            4
+          ],
+          "total_sessions_values": [
+            12
+          ],
+          "wait_sessions_values": [
+            0
+          ]
+        },
+        "wait": {
+          "mean_expected_retention_score": 0.4895397,
+          "mean_retained_mastery": 0.432274231,
+          "mean_retention_gain": 0.0,
+          "n": 256,
+          "teaching_sessions_values": [
+            0
+          ],
+          "test_sessions_values": [
+            0
+          ],
+          "total_sessions_values": [
+            12
+          ],
+          "wait_sessions_values": [
+            12
+          ]
+        }
+      },
+      "pairwise": {
+        "teach_fixed_minus_wait": {
+          "expected_retention_score": {
+            "ci95_high": 0.220750782,
+            "ci95_low": 0.207183833,
+            "learners_left_higher": 256,
+            "learners_left_lower": 0,
+            "learners_tied": 0,
+            "left": "teach_fixed",
+            "left_mean": 0.703507008,
+            "mean_difference_left_minus_right": 0.213967308,
+            "metric": "expected_retention_score",
+            "n": 256,
+            "right": "wait",
+            "right_mean": 0.4895397,
+            "se": 0.003444661
+          },
+          "retained_mastery": {
+            "ci95_high": 0.307852165,
+            "ci95_low": 0.288554768,
+            "learners_left_higher": 256,
+            "learners_left_lower": 0,
+            "learners_tied": 0,
+            "left": "teach_fixed",
+            "left_mean": 0.730477698,
+            "mean_difference_left_minus_right": 0.298203467,
+            "metric": "retained_mastery",
+            "n": 256,
+            "right": "wait",
+            "right_mean": 0.432274231,
+            "se": 0.004899628
+          }
+        },
+        "test_teach_adaptive_minus_teach_fixed": {
+          "expected_retention_score": {
+            "ci95_high": -0.004395739,
+            "ci95_low": -0.007283732,
+            "learners_left_higher": 37,
+            "learners_left_lower": 129,
+            "learners_tied": 90,
+            "left": "test_teach_adaptive",
+            "left_mean": 0.697667272,
+            "mean_difference_left_minus_right": -0.005839736,
+            "metric": "expected_retention_score",
+            "n": 256,
+            "right": "teach_fixed",
+            "right_mean": 0.703507008,
+            "se": 0.000733264
+          },
+          "retained_mastery": {
+            "ci95_high": -0.006616064,
+            "ci95_low": -0.010753083,
+            "learners_left_higher": 37,
+            "learners_left_lower": 129,
+            "learners_tied": 90,
+            "left": "test_teach_adaptive",
+            "left_mean": 0.721793125,
+            "mean_difference_left_minus_right": -0.008684573,
+            "metric": "retained_mastery",
+            "n": 256,
+            "right": "teach_fixed",
+            "right_mean": 0.730477698,
+            "se": 0.001050393
+          }
+        },
+        "test_teach_adaptive_minus_wait": {
+          "expected_retention_score": {
+            "ci95_high": 0.214956124,
+            "ci95_low": 0.20129902,
+            "learners_left_higher": 256,
+            "learners_left_lower": 0,
+            "learners_tied": 0,
+            "left": "test_teach_adaptive",
+            "left_mean": 0.697667272,
+            "mean_difference_left_minus_right": 0.208127572,
+            "metric": "expected_retention_score",
+            "n": 256,
+            "right": "wait",
+            "right_mean": 0.4895397,
+            "se": 0.003467552
+          },
+          "retained_mastery": {
+            "ci95_high": 0.299154449,
+            "ci95_low": 0.279883338,
+            "learners_left_higher": 256,
+            "learners_left_lower": 0,
+            "learners_tied": 0,
+            "left": "test_teach_adaptive",
+            "left_mean": 0.721793125,
+            "mean_difference_left_minus_right": 0.289518894,
+            "metric": "retained_mastery",
+            "n": 256,
+            "right": "wait",
+            "right_mean": 0.432274231,
+            "se": 0.004892954
+          }
+        }
+      }
+    }
+  },
+  "schema": "gnn-deferred-study-verification/v1",
+  "stage": "exploratory-local-pilot",
+  "test_runs": {
+    "Python 3.13.18": {
+      "command": "PYTHON=python3.13 sh run.sh check",
+      "log": "verification/check.log",
+      "log_sha256": "bb9e6dfdf72708371532dae05f0e9f75eb1c53708fd2e70e260724501518c4ae",
+      "skipped": 0,
+      "status": "pass",
+      "test_index": "verification/test-index.csv",
+      "test_index_sha256": "de71f70308ff3ee4d13c6ba74e8fe845701c43408d73f766179eac921ff57554",
+      "tests": 9
+    }
+  },
+  "verification_logs_sha256": {
+    "verification/check.log": "bb9e6dfdf72708371532dae05f0e9f75eb1c53708fd2e70e260724501518c4ae",
+    "verification/replay.log": "a2b04dcb1e151b0ca8c7e8a35e2109f1fbe6c5b78c4d8b741166c4cb15ea53f0",
+    "verification/study.log": "eb27ee912577a555f378982c8e61e29f6fd7b902a9c7be198a15e810a9fa37b2",
+    "verification/test-index.csv": "de71f70308ff3ee4d13c6ba74e8fe845701c43408d73f766179eac921ff57554"
+  },
+  "verified_utc": "2026-12-23T00:10:05+00:00"
+}

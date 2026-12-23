@@ -1,3 +1,55 @@
-# gnn-domain-tutoring
+# Tutoring and curriculum design: should a tutor teach, test or wait?
 
-Publication repository for Tutoring and curriculum design.
+**Status: unreleased research preprint; no DOI assigned.** Publication-ready manuscript for Tutoring and curriculum design in the Active Inference Institute GNN domain series, with the verified pilot code, pinned evidence, tests, historical receipt, six-chapter manuscript and tracked PDF, HTML and offline receipt.
+
+## Question
+
+Should a tutor teach, test or wait?
+
+## Findings
+
+**Learner-held-out response log loss** (128 learners, 16 predictions each):
+
+| Predictor | Mean log loss per learner | Per prediction |
+|---|---:|---:|
+| BKT (fit on train learners) | **7.8580** | **0.4911** |
+| Rolling mastery rule | 8.3608 | 0.5226 |
+
+Mastery minus BKT = **+0.5028** per learner, 95% t CI `[+0.3725, +0.6330]`;
+mastery is worse for 96 learners, better for 32, tied 0. BKT wins here even
+though its two-state fit omits the generator's confusable-misconception state.
+
+**Synthetic tutoring simulation** (256 learners):
+
+| Policy | Teaching/test/wait | Retained mastery | Expected retention score |
+|---|---:|---:|---:|
+| wait | 0 / 0 / 12 | 0.4323 | 0.4895 |
+| teach_fixed | 8 / 0 / 4 | **0.7305** | **0.7035** |
+| test_teach_adaptive | 8 / 4 / 0 | 0.7218 | 0.6977 |
+
+Adaptive testing did **not** beat fixed teaching under equal teaching time:
+retained mastery −0.0087 (95% CI `[-0.0108, -0.0066]`) and expected score
+−0.0058 (`[-0.0073, -0.0044]`). Both active policies greatly exceed wait
+(+0.2895/+0.2081 adaptive; +0.2982/+0.2140 fixed). In this fixture, noisy
+diagnostic tests plus a misspecified update model slightly misallocate teaching
+relative to even alternation; this is a negative result for the tested
+adaptive rule, not evidence against adaptive tutoring in general.
+
+Full tables: evidence/report.md (`evidence/report.md`), analysis.json (`evidence/analysis.json`).
+
+## Reproduce
+
+```sh
+PYTHON=python3.15 sh run.sh check
+PYTHON=python3.14 sh run.sh check
+PYTHON=python3.15 sh run.sh evidence
+PYTHON=python3.15 sh run.sh paper   # requires TEMPLATE_ROOT pinned Template checkout
+```
+
+`sh run.sh check` runs the pilot tests plus publication checks. `sh run.sh evidence` verifies the committed evidence manifest and source hashes. The tracked artifacts are `paper/gnn-domain-tutoring.pdf`, `paper/gnn-domain-tutoring.html` and `paper/receipt.json`.
+
+## Scope and boundary
+
+Release a prerequisite graph and a trace of why each item was selected. Logged choices cannot identify the effect of tutoring actions absent from the records. Reserve causal claims for controlled evaluation.
+
+See `docs/review.md` and `docs/claims.md` for limitations and claim provenance. Data and software provenance follow citation and FAIR-data practice.
