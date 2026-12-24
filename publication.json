@@ -1,4 +1,9 @@
 {
+  "alphaxiv": {
+    "slug": "2612.tutoring-curriculum-design-active-inference",
+    "track": "ai",
+    "url": "https://www.alphaxiv.org/abs/2612.tutoring-curriculum-design-active-inference"
+  },
   "alt": "Graphical abstract. Should a tutor teach, test or wait?. Learner-held-out response log loss (128 learners, 16 predictions each):. Scope: Release a prerequisite graph and a trace of why each item was selected. Logged choices cannot identify the effect of tutoring actions absent from the records. Reserve causal claims for controlled eval",
   "category": "Education",
   "components": {
