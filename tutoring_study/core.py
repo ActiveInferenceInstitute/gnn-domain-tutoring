@@ -179,7 +179,8 @@ def mastery_eval_loss(sequence: list[int]) -> float:
 
 
 def evaluate_response_benchmark(
-    train: list[LearnerStream], evaluation: list[LearnerStream]
+    train: list[LearnerStream], evaluation: list[LearnerStream], *,
+    replay_matches: list[bool] | None = None,
 ) -> tuple[dict[int, dict[str, float]], list[dict]]:
     fits: dict[int, dict[str, float]] = {}
     params_by_skill: dict[int, tuple[float, float, float, float]] = {}
@@ -197,8 +198,12 @@ def evaluate_response_benchmark(
         for skill in (1, 2):
             seq = skill_sequence(stream, skill)
             # Both predictors replay the identical observed response stream.
+            original = tuple(seq)
             bkt_total += bkt_eval_loss(seq, params_by_skill[skill])
+            same_input = tuple(seq) == original and len(seq) == TRIALS_PER_SKILL
             mastery_total += mastery_eval_loss(seq)
+            if replay_matches is not None:
+                replay_matches.append(same_input and tuple(seq) == original)
         rows.append(
             {
                 "learner_id": stream.learner_id,
@@ -260,6 +265,7 @@ class ActionRecord:
     teaching_sessions: int
     test_sessions: int
     wait_sessions: int
+    mastery_before_gap: tuple[float, float]
 
 
 def run_policy_on_learner(learner: SimLearner, policy: str) -> ActionRecord:
@@ -304,16 +310,24 @@ def run_policy_on_learner(learner: SimLearner, policy: str) -> ActionRecord:
         raise ValueError(f"Unknown policy {policy}")
 
     # Retention gap: forgetting deliberately removed, so state is unchanged.
+    mastery_before_gap = (m1, m2)
     for _ in range(RETENTION_GAP):
         actions.append(("gap", 0))
-    return ActionRecord(actions, m1, m2, teaching, test, wait)
+    return ActionRecord(actions, m1, m2, teaching, test, wait, mastery_before_gap)
 
 
-def simulate_tutoring(learners: list[SimLearner]) -> list[dict]:
+def simulate_tutoring(
+    learners: list[SimLearner], *, stable_gaps: list[bool] | None = None,
+) -> list[dict]:
     rows = []
     for learner in learners:
         for policy in ("wait", "teach_fixed", "test_teach_adaptive"):
             record = run_policy_on_learner(learner, policy)
+            if stable_gaps is not None:
+                stable_gaps.append(
+                    record.mastery_before_gap == (record.m1, record.m2)
+                    and record.actions[TOTAL_SESSIONS:] == [("gap", 0)] * RETENTION_GAP
+                )
             initial = 0.5 * (learner.initial_m1 + learner.initial_m2)
             retained = 0.5 * (record.m1 + record.m2)
             rows.append(
