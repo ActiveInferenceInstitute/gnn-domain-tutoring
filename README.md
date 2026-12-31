@@ -59,3 +59,14 @@ PYTHON=python3.15 sh run.sh paper   # requires TEMPLATE_ROOT pinned Template che
 Release a prerequisite graph and a trace of why each item was selected. Logged choices cannot identify the effect of tutoring actions absent from the records. Reserve causal claims for controlled evaluation.
 
 See `docs/review.md` and `docs/claims.md` for limitations and claim provenance. Data and software provenance follow citation and FAIR-data practice.
+
+### Replay after the pilot gate correction
+
+The release evidence and its source hashes remain pinned to the original
+publication. The current replay source hashes are in `replay.json`, alongside
+the SHA-256 of the release evidence manifest. Use `sh run.sh evidence` to
+check the hashes and `sh run.sh verify` to reproduce the original outputs.
+To regenerate the current source hashes, run
+`python -m tutoring_study.study run --out NEW_DIRECTORY` and take the
+`code_files` from the fresh manifest after checking that the evidence hashes
+still match the published files.
