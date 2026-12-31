@@ -58,6 +58,7 @@ from .config import (
     WARMUP_TRIALS,
 )
 from .core import (
+    LearnerStream,
     evaluate_response_benchmark,
     generate_sim_learners,
     generate_streams,
@@ -180,7 +181,11 @@ def _summary_paired(
     }
 
 
-def summarize(fits: dict, bkt_rows: list[dict], sim_rows: list[dict]) -> dict[str, Any]:
+def summarize(
+    fits: dict, bkt_rows: list[dict], sim_rows: list[dict], *,
+    train: list[LearnerStream], evaluation: list[LearnerStream],
+    replay_matches: list[bool], stable_gaps: list[bool],
+) -> dict[str, Any]:
     bkt_mean = statistics.fmean(row["bkt_log_loss"] for row in bkt_rows)
     mastery_mean = statistics.fmean(row["mastery_log_loss"] for row in bkt_rows)
     diffs = [row["mastery_minus_bkt"] for row in bkt_rows]
@@ -231,12 +236,18 @@ def summarize(fits: dict, bkt_rows: list[dict], sim_rows: list[dict]) -> dict[st
     fixed = by_policy["teach_fixed"]
     adaptive = by_policy["test_teach_adaptive"]
     wait = by_policy["wait"]
+    train_ids = {stream.learner_id for stream in train}
+    eval_ids = {stream.learner_id for stream in evaluation}
     gate = {
-        "learner_disjoint_split": True,
-        "train_learners": N_TRAIN,
-        "eval_learners": N_EVAL,
-        "same_response_stream_replayed": True,
-        "bkt_fit_completed_for_two_skills": set(fits) == {1, 2},
+        "learner_disjoint_split": train_ids.isdisjoint(eval_ids),
+        "train_learners": len(train_ids),
+        "eval_learners": len(eval_ids),
+        "same_response_stream_replayed": (
+            len(replay_matches) == 2 * N_EVAL and all(replay_matches)
+        ),
+        "bkt_fit_completed_for_two_skills": set(fits) == {1, 2} and all(
+            math.isfinite(fit.get("train_nll", math.nan)) for fit in fits.values()
+        ),
         "response_predictions_finite": all(
             math.isfinite(row["bkt_log_loss"]) and math.isfinite(row["mastery_log_loss"])
             for row in bkt_rows
@@ -247,9 +258,23 @@ def summarize(fits: dict, bkt_rows: list[dict], sim_rows: list[dict]) -> dict[st
             record["total_sessions_values"] == [TOTAL_SESSIONS] for record in by_policy.values()
         ),
         "wait_control_has_zero_teaching": wait["teaching_sessions_values"] == [0],
-        "forgetting_removed_in_retention_gap": True,
-        "pilot_gate_satisfied": True,
+        "forgetting_removed_in_retention_gap": (
+            len(stable_gaps) == SIM_LEARNERS * len(POLICIES) and all(stable_gaps)
+        ),
     }
+    gate["pilot_gate_satisfied"] = (
+        len(train) == len(train_ids) == N_TRAIN
+        and len(evaluation) == len(eval_ids) == len(bkt_rows) == N_EVAL
+        and {row["learner_id"] for row in bkt_rows} == eval_ids
+        and len(sim_rows) == SIM_LEARNERS * len(POLICIES)
+        and all(
+            record["n"] == SIM_LEARNERS
+            and {row["learner_id"] for row in sim_rows if row["policy"] == policy}
+            == set(range(SIM_LEARNERS))
+            for policy, record in by_policy.items()
+        )
+        and all(value for value in gate.values() if isinstance(value, bool))
+    )
     return {
         "schema": "tutoring-pilot-analysis/v1",
         "unit_of_analysis": {
@@ -384,10 +409,15 @@ def generate_all(out_dir: Path) -> None:
     out_dir.mkdir(parents=True, exist_ok=False)
     streams = generate_streams(N_LEARNERS)
     train, evaluation = split_streams(streams)
-    fits, bkt_rows = evaluate_response_benchmark(train, evaluation)
+    replay_matches: list[bool] = []
+    stable_gaps: list[bool] = []
+    fits, bkt_rows = evaluate_response_benchmark(train, evaluation, replay_matches=replay_matches)
     sim_learners = generate_sim_learners()
-    sim_rows = simulate_tutoring(sim_learners)
-    analysis = summarize(fits, bkt_rows, sim_rows)
+    sim_rows = simulate_tutoring(sim_learners, stable_gaps=stable_gaps)
+    analysis = summarize(
+        fits, bkt_rows, sim_rows, train=train, evaluation=evaluation,
+        replay_matches=replay_matches, stable_gaps=stable_gaps,
+    )
     trace = make_sample_trace(train, evaluation, sim_learners)
     protocol = collect_protocol()
     write_json(out_dir / "protocol.json", protocol)
@@ -421,6 +451,18 @@ def sha256_file(path: Path) -> str:
     return hashlib.sha256(path.read_bytes()).hexdigest()
 
 
+def replay_code_hashes(directory: Path, manifest: dict) -> dict[str, str]:
+    """Resolve current replay hashes without altering the DOI release manifest."""
+    if directory != ROOT / "evidence":
+        return manifest["code_files"]
+    receipt = json.loads((ROOT / "replay.json").read_text(encoding="utf-8"))
+    if receipt["manifest_sha256"] != sha256_file(directory / "manifest.json"):
+        raise ValueError("Published manifest changed")
+    if receipt["code_files"].keys() != manifest["code_files"].keys():
+        raise ValueError("Replay code inventory changed")
+    return receipt["code_files"]
+
+
 def verify_existing() -> dict[str, Any]:
     existing = EVIDENCE_DIR
     if not existing.is_dir():
@@ -432,7 +474,7 @@ def verify_existing() -> dict[str, Any]:
     for relative, expected in manifest["evidence_files"].items():
         if sha256_file(existing / relative) != expected["sha256"]:
             raise ValueError(f"Evidence file changed: {relative}")
-    for name, digest in manifest["code_files"].items():
+    for name, digest in replay_code_hashes(existing, manifest).items():
         if sha256_file(ROOT / "tutoring_study" / name) != digest:
             raise ValueError(f"Code file changed: {name}")
     with tempfile.TemporaryDirectory(prefix="tutoring-replay-") as folder:

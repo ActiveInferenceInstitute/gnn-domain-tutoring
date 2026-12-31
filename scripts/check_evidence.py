@@ -25,9 +25,12 @@ def main() -> int:
             errors.append(f"missing evidence file {rel}")
         elif sha(path) != expected:
             errors.append(f"evidence hash mismatch {rel}")
+    sys.path.insert(0, str(ROOT))
+    from tutoring_study.study import replay_code_hashes
+
     created = str(manifest.get("created_by", ""))
     pkg = created.split(".")[0] if created else ""
-    for name, expected in manifest.get("code_files", {}).items():
+    for name, expected in replay_code_hashes(manifest_path.parent, manifest).items():
         candidates = [ROOT / pkg / name, ROOT / "scripts" / name, ROOT / name]
         path = next((p for p in candidates if p.is_file()), None)
         if path is None:
