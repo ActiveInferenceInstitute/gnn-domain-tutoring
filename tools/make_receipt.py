@@ -7,7 +7,9 @@ import csv
 import datetime as dt
 import hashlib
 import json
+import platform
 import re
+import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -19,6 +21,13 @@ def sha(path: Path) -> str:
 
 
 def main() -> None:
+    # Record the interpreter that runs this tool; run it with the interpreter that
+    # produced verification/*.log. run.sh refuses anything older than 3.14, so a
+    # receipt naming an older interpreter could not have come from these commands.
+    if sys.version_info < (3, 14):
+        raise SystemExit("Use Python 3.14 or 3.15, the interpreters run.sh accepts")
+    python_version = platform.python_version()
+    python_prefix = f"PYTHON=python{sys.version_info.major}.{sys.version_info.minor}"
     check_log = ROOT / "verification" / "check.log"
     replay_log = ROOT / "verification" / "replay.log"
     study_log = ROOT / "verification" / "study.log"
@@ -81,13 +90,13 @@ def main() -> None:
         "research_rank": 11,
         "stage": "exploratory-local-pilot",
         "verified_utc": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),
-        "python": "3.13.18",
+        "python": python_version,
         "test_runs": {
-            "Python 3.13.18": {
+            f"Python {python_version}": {
                 "tests": EXPECTED_TESTS,
                 "skipped": 0,
                 "status": "pass",
-                "command": "PYTHON=python3.13 sh run.sh check",
+                "command": f"{python_prefix} sh run.sh check",
                 "log": "verification/check.log",
                 "log_sha256": sha(check_log),
                 "test_index": "verification/test-index.csv",
@@ -117,7 +126,7 @@ def main() -> None:
                 "ok": replay["ok"],
                 "evidence_files_checked": replay["evidence_files_checked"],
                 "replayed_files": replay["replayed_files"],
-                "command": "PYTHON=python3.13 sh run.sh verify",
+                "command": f"{python_prefix} sh run.sh verify",
                 "log": "verification/replay.log",
                 "log_sha256": sha(replay_log),
             },
