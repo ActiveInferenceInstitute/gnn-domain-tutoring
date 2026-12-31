@@ -37,8 +37,8 @@ action variation are available.
 
 ## Findings
 
-1. **Response benchmark:** BKT mean total log loss 7.8580 vs mastery 8.3608;
-   mastery−BKT +0.5028, CI [+0.3725, +0.6330]; mastery worse in 96/128 learners.
+1. **Response benchmark:** BKT mean total log loss 7.5435 vs mastery 8.3608;
+   mastery−BKT +0.8173, CI [+0.5927, +1.0419]; mastery worse in 98/128 learners.
    BKT captures temporal learning despite omitting the generator's explicit
    misconception state.
 2. **Retention simulation:** fixed teaching 0.7305 retained mastery vs adaptive

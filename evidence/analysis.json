@@ -3,16 +3,16 @@
     "1": {
       "p_guess": 0.3,
       "p_init": 0.4,
-      "p_slip": 0.05,
+      "p_slip": 0.1,
       "p_transit": 0.1,
-      "train_nll": 816.0123453956868
+      "train_nll": 778.1786491070882
     },
     "2": {
       "p_guess": 0.2,
       "p_init": 0.4,
       "p_slip": 0.1,
-      "p_transit": 0.05,
-      "train_nll": 784.8461006720327
+      "p_transit": 0.1,
+      "train_nll": 755.9471824610717
     }
   },
   "gate_checks": {
@@ -29,18 +29,18 @@
     "wait_control_has_zero_teaching": true
   },
   "response_benchmark": {
-    "ci95_high": 0.632972605,
-    "ci95_low": 0.372536868,
-    "mastery_higher_than_bkt_learners": 96,
-    "mastery_lower_than_bkt_learners": 32,
-    "mean_bkt_log_loss": 7.858047521,
-    "mean_bkt_per_prediction": 0.49112797,
+    "ci95_high": 1.041903249,
+    "ci95_low": 0.59274609,
+    "mastery_higher_than_bkt_learners": 98,
+    "mastery_lower_than_bkt_learners": 30,
+    "mean_bkt_log_loss": 7.543477588,
+    "mean_bkt_per_prediction": 0.471467349,
     "mean_mastery_log_loss": 8.360802258,
-    "mean_mastery_minus_bkt": 0.502754736,
+    "mean_mastery_minus_bkt": 0.817324669,
     "mean_mastery_per_prediction": 0.522550141,
     "n_eval_learners": 128,
     "predictions_per_learner": 16,
-    "se": 0.065795706,
+    "se": 0.113473722,
     "tied_learners": 0
   },
   "schema": "tutoring-pilot-analysis/v1",

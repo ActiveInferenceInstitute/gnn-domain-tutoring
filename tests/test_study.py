@@ -1,4 +1,5 @@
 import json
+import math
 from pathlib import Path
 import tempfile
 import unittest
@@ -26,6 +27,23 @@ class TutoringStudyTests(unittest.TestCase):
         self.assertEqual(
             set(protocol["tutoring_simulation"]["policies"]), set(POLICIES)
         )
+
+    def test_bkt_learning_transition_never_unlearns_mastered_state(self):
+        sequence = [0, 0, 0, 0, 0]
+        slow = (1.0, 0.05, 0.3, 0.1)
+        fast = (1.0, 0.4, 0.3, 0.1)
+        self.assertAlmostEqual(
+            core.bkt_predictive_log_loss(sequence, slow),
+            core.bkt_predictive_log_loss(sequence, fast),
+        )
+        self.assertAlmostEqual(
+            core.bkt_eval_loss(sequence, slow),
+            core.bkt_eval_loss(sequence, fast),
+        )
+        # With p_init=1 the learner is mastered throughout, so each response has
+        # the same likelihood independent of the learning transition probability.
+        expected = -len(sequence) * math.log(0.1)
+        self.assertAlmostEqual(core.bkt_predictive_log_loss(sequence, slow), expected)
 
     def test_gate_rejects_changed_response_replay(self):
         score = core.bkt_eval_loss

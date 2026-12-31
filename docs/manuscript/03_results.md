@@ -16,17 +16,17 @@ Local exploratory synthetic pilot for GNN Research Study 11. No remote write or 
 
 | Predictor | Mean log loss per learner | Per-prediction |
 |---|---:|---:|
-| BKT (fitted on 128 train learners) | 7.8580 | 0.4911 |
+| BKT (fitted on 128 train learners) | 7.5435 | 0.4715 |
 | Rolling mastery rule | 8.3608 | 0.5226 |
 
-Paired difference (mastery − BKT): **+0.5028** per learner, 95% t CI [+0.3725, +0.6330]; mastery lower 32, higher 96, tied 0.
+Paired difference (mastery − BKT): **+0.8173** per learner, 95% t CI [+0.5927, +1.0419]; mastery lower 30, higher 98, tied 0.
 
 ### Fitted BKT parameters
 
 | Skill | p_init | p_transit | p_guess | p_slip | Train NLL |
 |---:|---:|---:|---:|---:|---:|
-| 1 | 0.4 | 0.1 | 0.3 | 0.05 | 816.012 |
-| 2 | 0.4 | 0.05 | 0.2 | 0.1 | 784.846 |
+| 1 | 0.4 | 0.1 | 0.3 | 0.1 | 778.179 |
+| 2 | 0.4 | 0.1 | 0.2 | 0.1 | 755.947 |
 
 ## Synthetic tutoring simulation (256 learners; equal total 12 sessions; 8 teaching sessions for fixed/adaptive)
 
