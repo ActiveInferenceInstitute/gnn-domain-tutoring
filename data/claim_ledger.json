@@ -75,7 +75,7 @@
     {
       "claim_id": "manuscript_value_10",
       "kind": "number",
-      "value": "7.8580",
+      "value": "7.5435",
       "source": "evidence/report.md (presentation value)",
       "source_path": "evidence/report.md",
       "source_tier": "claim_ledger"
@@ -83,7 +83,7 @@
     {
       "claim_id": "manuscript_value_11",
       "kind": "number",
-      "value": "0.4911",
+      "value": "0.4715",
       "source": "evidence/report.md (presentation value)",
       "source_path": "evidence/report.md",
       "source_tier": "claim_ledger"
@@ -107,7 +107,7 @@
     {
       "claim_id": "manuscript_value_14",
       "kind": "number",
-      "value": "+0.5028",
+      "value": "+0.8173",
       "source": "evidence/report.md (presentation value)",
       "source_path": "evidence/report.md",
       "source_tier": "claim_ledger"
@@ -123,7 +123,7 @@
     {
       "claim_id": "manuscript_value_16",
       "kind": "number",
-      "value": "+0.3725",
+      "value": "+0.5927",
       "source": "evidence/report.md (presentation value)",
       "source_path": "evidence/report.md",
       "source_tier": "claim_ledger"
@@ -131,7 +131,7 @@
     {
       "claim_id": "manuscript_value_17",
       "kind": "number",
-      "value": "+0.6330",
+      "value": "+1.0419",
       "source": "evidence/report.md (presentation value)",
       "source_path": "evidence/report.md",
       "source_tier": "claim_ledger"
@@ -139,7 +139,7 @@
     {
       "claim_id": "manuscript_value_18",
       "kind": "number",
-      "value": "96",
+      "value": "98",
       "source": "evidence/report.md (presentation value)",
       "source_path": "evidence/report.md",
       "source_tier": "claim_ledger"
@@ -147,7 +147,7 @@
     {
       "claim_id": "manuscript_value_19",
       "kind": "number",
-      "value": "32",
+      "value": "30",
       "source": "evidence/report.md (presentation value)",
       "source_path": "evidence/report.md",
       "source_tier": "claim_ledger"
@@ -531,7 +531,7 @@
     {
       "claim_id": "manuscript_value_67",
       "kind": "number",
-      "value": "816.012",
+      "value": "778.179",
       "source": "evidence/report.md (presentation value)",
       "source_path": "evidence/report.md",
       "source_tier": "claim_ledger"
@@ -539,7 +539,7 @@
     {
       "claim_id": "manuscript_value_68",
       "kind": "number",
-      "value": "784.846",
+      "value": "755.947",
       "source": "evidence/report.md (presentation value)",
       "source_path": "evidence/report.md",
       "source_tier": "claim_ledger"

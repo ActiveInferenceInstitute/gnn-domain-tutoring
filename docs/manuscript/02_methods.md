@@ -18,9 +18,11 @@ action variation are available.
   unmastered). Learner split: IDs 0–127 train, 128–255 held out; no overlap.
 - **BKT:** two-state fit per skill on training learners by deterministic grid
   search over p_init {0.2,0.4,0.6,0.8}, p_transit {0.05,0.1,0.2,0.3,0.4},
-  p_guess {0.05,0.1,0.2,0.3}, p_slip {0.05,0.1,0.2,0.3}. Filter predictions
-  replay the same observed response stream; score trials 4–11 per skill
-  (16 predictions/learner).
+  p_guess {0.05,0.1,0.2,0.3}, p_slip {0.05,0.1,0.2,0.3}. After each response the
+  posterior mastery updates with the standard BKT learning transition
+  `p_mastered = posterior + (1 - posterior) * p_transit` (a mastered learner
+  stays mastered). Filter predictions replay the same observed response stream;
+  score trials 4–11 per skill (16 predictions/learner).
 - **Mastery baseline:** rolling window 4; predictive probability
   (corrects+1)/(n+2), clipped [0.02, 0.98]; identical held-out response stream.
 - **Tutoring simulation:** 256 synthetic learners seeds 51000–51255; initial
@@ -37,8 +39,8 @@ action variation are available.
 
 ## Findings
 
-1. **Response benchmark:** BKT mean total log loss 7.8580 vs mastery 8.3608;
-   mastery−BKT +0.5028, CI [+0.3725, +0.6330]; mastery worse in 96/128 learners.
+1. **Response benchmark:** BKT mean total log loss 7.5435 vs mastery 8.3608;
+   mastery−BKT +0.8173, CI [+0.5927, +1.0419]; mastery worse in 98/128 learners.
    BKT captures temporal learning despite omitting the generator's explicit
    misconception state.
 2. **Retention simulation:** fixed teaching 0.7305 retained mastery vs adaptive

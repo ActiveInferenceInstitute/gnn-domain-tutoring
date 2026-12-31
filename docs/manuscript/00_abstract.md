@@ -27,11 +27,11 @@
 
 | Predictor | Mean log loss per learner | Per prediction |
 |---|---:|---:|
-| BKT (fit on train learners) | **7.8580** | **0.4911** |
+| BKT (fit on train learners) | **7.5435** | **0.4715** |
 | Rolling mastery rule | 8.3608 | 0.5226 |
 
-Mastery minus BKT = **+0.5028** per learner, 95% t CI `[+0.3725, +0.6330]`;
-mastery is worse for 96 learners, better for 32, tied 0. BKT wins here even
+Mastery minus BKT = **+0.8173** per learner, 95% t CI `[+0.5927, +1.0419]`;
+mastery is worse for 98 learners, better for 30, tied 0. BKT wins here even
 though its two-state fit omits the generator's confusable-misconception state.
 
 **Synthetic tutoring simulation** (256 learners):

@@ -119,7 +119,7 @@ def bkt_predictive_log_loss(sequence: list[int], params: tuple[float, float, flo
             posterior = p_mastered * (1.0 - p_slip) / p_correct
         else:
             posterior = p_mastered * p_slip / max(1e-9, 1.0 - p_correct)
-        p_mastered = posterior * (1.0 - p_transit) + (1.0 - posterior) * p_transit
+        p_mastered = posterior + (1.0 - posterior) * p_transit
     return total
 
 
@@ -160,7 +160,7 @@ def bkt_eval_loss(sequence: list[int], params: tuple[float, float, float, float]
             posterior = p_mastered * (1.0 - p_slip) / p_correct
         else:
             posterior = p_mastered * p_slip / max(1e-9, 1.0 - p_correct)
-        p_mastered = posterior * (1.0 - p_transit) + (1.0 - posterior) * p_transit
+        p_mastered = posterior + (1.0 - posterior) * p_transit
     return total
 
 
