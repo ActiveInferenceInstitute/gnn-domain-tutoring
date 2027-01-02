@@ -1,0 +1,12 @@
+{
+  "schema": "aii-readiness/v1",
+  "repo": "ActiveInferenceInstitute/gnn-domain-tutoring",
+  "tier": "python-library",
+  "standard_version": "1.1.0",
+  "default_branch": "main",
+  "baseline": {
+    "commit": "8f1d19c78bcf4778d435339a00b9f357c3e3d397",
+    "measured_at": "2027-01-01"
+  },
+  "waivers": []
+}

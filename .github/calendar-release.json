@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "repository": "ActiveInferenceInstitute/gnn-domain-tutoring",
+  "tag": "v2026.12.23",
+  "mode": "python",
+  "anchors": [
+    "pyproject.toml",
+    "CITATION.cff",
+    "README.md"
+  ],
+  "rationale": "The package follows the Zenodo-locked publication date (2026.12.23). The preprint DOI and its original evidence remain tied to the published revision."
+}
